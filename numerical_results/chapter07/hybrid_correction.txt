@@ -1,0 +1,6 @@
+1000 training pairs, training 2.5 s, final one-step loss 1.569e-07
+method             max |theta error| at t = 10   F evaluations per step
+explicit Euler     6.326e+00                    1
+Euler + network    2.643e-03                    1
+Heun               3.671e-02                    2
+RK4                7.883e-05                    4

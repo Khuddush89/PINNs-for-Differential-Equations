@@ -1,0 +1,2 @@
+(a) quadrature PINN:   final loss 5.202e-08, max error 1.416e-04,  15.8 s
+(b) local-system PINN: final loss 2.356e-06, max error 6.157e-04,   4.1 s

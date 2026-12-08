@@ -1,0 +1,7 @@
+noise    method   max|k err| on [0.1,0.9] \ mid   max|k err| near 1/2   max|u err|   time (s)
+0.000    PINN     4.813e-03                    5.794e-03           1.85e-04      11.0
+         OLS-FD   4.683e-03                    4.244e-03           1.91e-04       0.4   (alpha = 1e-06)
+0.001    PINN     7.320e-03                    7.759e-03           4.27e-04      10.3
+         OLS-FD   1.556e-02                    1.228e-02           8.07e-04       0.1   (alpha = 1e-02)
+0.010    PINN     4.804e-02                    5.115e-02           1.36e-02      10.2
+         OLS-FD   6.006e-02                    3.043e-02           5.56e-03       0.1   (alpha = 1e-01)

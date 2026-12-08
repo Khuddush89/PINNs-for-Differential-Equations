@@ -1,0 +1,15 @@
+function   N     L1 uniform   L1 graded    GL           Gauss-Jacobi (Q = 16)
+t^2        64     8.933e-04    4.275e-03    8.801e-03    6.661e-15
+t^2       256     1.131e-04    5.655e-04    2.203e-03    6.661e-15
+t^2      1024     1.423e-05    7.256e-05    5.509e-04    6.661e-15
+sin t      64     3.678e-04    1.753e-03    1.604e-02    1.776e-15
+sin t     256     4.710e-05    2.353e-04    8.024e-03    1.998e-15
+sin t    1024     5.956e-06    3.037e-05    4.012e-03    1.998e-15
+t^a        64     2.422e-01    2.422e-01    1.138e-01    1.511e-02
+t^a       256     2.422e-01    2.422e-01    1.138e-01    1.511e-02
+t^a      1024     2.422e-01    2.422e-01    1.138e-01    1.511e-02
+cost: seconds to evaluate D^a u at all N grid points (u = sin t)
+    N     L1 (matrix-vector, matrix given)   GL      Gauss-Jacobi Q = 16
+  1000                   0.0056            0.0015       0.0005
+  2000                   0.0057            0.0033       0.0005
+  4000      (matrix not formed)            0.0082       0.0006

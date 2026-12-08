@@ -1,0 +1,26 @@
+A1  y = exp(-0.5 t): best time 2, |dy/dk| = 2/e = 0.735759, s.e. = 1.359141 sigma
+A3  singular values 2.000500 4.998750e-04, condition number 4002.0
+A4  x_alpha = 50.0500, unregularised 100.1000
+A5  k = c = 1: 0.2500 0.2500 0.3750 0.1250 ; k = 2, c = 0: 0.166667 0.166667 0.666667 0.000000
+A6  L_r = (2 pi)^4/2 = 779.2727, L_b = 1
+A7  lam_hat = 250.0, new lam = 34.0
+A8  flux jump 0.8, cPINN term 0.64 mu
+A9  int (phi_2')^2 = 10.0000 (exact 10)
+A10 c_1 = -0.333333
+A12 implicit Euler dy1/dkappa = -0.0413223, exact -0.0452419
+A13 DeepONet parameters 15351
+A14 FNO parameters (torch count) 74209, real numbers 139745
+A15 I_max = 0.303813, at S = 0.333333
+A16 w_max = 5 q/(384 EI) = 0.005208
+A17 bound factor L^2/8 = 0.5, error bound 0.0050
+B1  singular values of J: 3.4134 1.6590; s.e. (sigma = 0.01): c 3.11e-03, k 5.94e-03
+B4  lam =   1: theta = 1.000000, L_b = 1.000000 <= 4/lam = 4.0000
+B4  lam =  10: theta = 0.181818, L_b = 0.033058 <= 4/lam = 0.4000
+B4  lam = 100: theta = 0.019802, L_b = 0.000392 <= 4/lam = 0.0400
+B6  int phi_1^2 = 2.4000, int phi_1 phi_3 = -0.4000
+B7  CN estimate kappa = 0.9991675, bias -8.325e-04, -(kappa k)^2/12 = -8.333e-04
+B8  y* = 0.381966, f'(y*) = 0.372678
+B8  y* = 2.618034, f'(y*) = -0.372678
+B8  f'(0) = -0.5
+B11 r = ln2/3 = 0.231049, beta = 0.485908, R0 = 1.9436
+B12 break-even N = 1809.05

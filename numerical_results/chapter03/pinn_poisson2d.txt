@@ -1,0 +1,5 @@
+after 2000 Adam iterations: loss = 3.801e-02
+after L-BFGS (526 evaluations): loss = 4.174e-06
+max error on a 101 x 101 grid = 1.311e-05, rel. L2 error = 8.306e-06
+rms residual on the grid = 2.185e-03
+five-point finite differences, h = 1/300: max error = 9.139e-06

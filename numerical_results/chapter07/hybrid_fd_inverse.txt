@@ -1,0 +1,8 @@
+noise   method          kappa       rel. error   time (s)
+0.00    hybrid CN      0.100048    4.75e-04       0.80
+        PINN           0.099512    4.88e-03      13.80
+0.01    hybrid CN      0.099464    5.36e-03       0.05
+        PINN           0.099282    7.18e-03      13.06
+noise-free data, CN grid h = 1/50, k = 1/100: kappa = 0.1000475, rel. error 4.8e-04
+noise-free data, CN grid h = 1/100, k = 1/200: kappa = 0.1000119, rel. error 1.2e-04
+noise-free data, CN grid h = 1/200, k = 1/400: kappa = 0.1000030, rel. error 3.0e-05

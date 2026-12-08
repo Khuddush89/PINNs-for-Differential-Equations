@@ -1,0 +1,80 @@
+ok   y(0.5)                                 1.79744254
+ok   y(1)                                   3.43656366
+ok   phi2(0.5)                              1.77083333
+ok   phi3(0.5)                              1.79427083
+ok   Euler y(0.1)                           1.10000
+ok   exact y(0.1)                           1.11034184
+ok   Euler y(0.2)                           1.22000
+ok   exact y(0.2)                           1.24280552
+ok   Euler y(0.3)                           1.36200
+ok   exact y(0.3)                           1.39971762
+ok   Euler y(0.4)                           1.52820
+ok   exact y(0.4)                           1.58364940
+ok   Euler y(0.5)                           1.72102
+ok   exact y(0.5)                           1.79744254
+ok   Euler err(0.5)                         7.642
+ok   Heun y(0.1)                            1.11000000
+ok   exact y(0.1)                           1.11034184
+ok   Heun y(0.2)                            1.24205000
+ok   exact y(0.2)                           1.24280552
+ok   Heun y(0.3)                            1.39846525
+ok   exact y(0.3)                           1.39971762
+ok   Heun y(0.4)                            1.58180410
+ok   exact y(0.4)                           1.58364940
+ok   Heun y(0.5)                            1.79489353
+ok   exact y(0.5)                           1.79744254
+ok   Heun err(0.5)                          2.549
+ok   RK4 y(0.1)                             1.11034167
+ok   exact y(0.1)                           1.11034184
+ok   RK4 y(0.2)                             1.24280514
+ok   exact y(0.2)                           1.24280552
+ok   RK4 y(0.3)                             1.39971699
+ok   exact y(0.3)                           1.39971762
+ok   RK4 y(0.4)                             1.58364848
+ok   exact y(0.4)                           1.58364940
+ok   RK4 y(0.5)                             1.79744128
+ok   exact y(0.5)                           1.79744254
+ok   RK4 err(0.5)                           1.26
+ok   osc y1                                 0.99500417
+ok   osc v1                                 -0.09983333
+ok   -sin0.1                                -0.09983342
+ok   fwd h=0.1                              2.858841955
+ok   cen h=0.1                              2.722814564
+ok   FD y(0.25)                             0.180230
+ok   FD exact(0.25)                         0.179905
+ok   FD y(0.5)                              0.387348
+ok   FD exact(0.5)                          0.386819
+ok   FD y(0.75)                             0.649926
+ok   FD exact(0.75)                         0.649448
+ok   shoot s                                0.70183626
+ok   heat u1^1                              0.541421
+ok   heat u2^1                              0.765685
+ok   heat u1^2                              0.414558
+ok   heat u2^2                              0.586274
+ok   heat exact                             0.431687
+ok   L2 norm                                0.182574
+ok   P2(5)                                  2.266667
+ok   sqrt5                                  2.236068
+ok   Legendre coef                          1.175201
+ok   Legendre coef                          1.103638
+ok   Legendre coef                          0.357814
+ok   Legendre coef                          0.996294
+ok   Legendre coef                          0.536722
+ok   GD f_1                                 3.210000
+ok   GD f_2                                 1.272900
+ok   GD f_3                                 0.548721
+ok   GD f_4                                 0.250123
+ok   GD f_5                                 0.117873
+ok   GD f_6                                 0.056586
+ok   Newton x2                              2.094568121
+ok   Newton x3                              2.094551482
+ok   Euler y10                              3.18748492
+ok   Euler bound                            0.4671
+ok   Richardson                             3.42570590
+ok   Richardson err                         1.086
+ok   R_RK4(-2.5)                            0.648438
+ok   colloc a                               -0.953157
+ok   colloc b                               0.313332
+ok   colloc y(1)                            0.360175
+
+0 missing value(s)

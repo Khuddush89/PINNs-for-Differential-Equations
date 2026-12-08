@@ -1,0 +1,9 @@
+case         method          max error   time (s)
+(a) smooth   Galerkin K=20   3.691e-15    0.0
+             PINN            2.294e-06     6.4
+             VPINN           3.864e-06     3.6
+             hp-VPINN        3.918e-05     8.7
+(b) rough    Galerkin K=20   1.059e-02    0.0
+             PINN            6.405e-02     5.3
+             VPINN           8.405e-03     3.7
+             hp-VPINN        8.280e-02     9.3

@@ -1,0 +1,10 @@
+points  sampling   training loss   test residual   max error
+    64  grid        2.129e-07       8.878e-03      5.576e-04
+    64  random      4.108e-07       5.021e-03      1.424e-03
+    64  Sobol       1.403e-07       2.414e-05      4.989e-05
+   256  grid        4.371e-07       1.187e-05      7.622e-06
+   256  random      6.449e-07       1.924e-06      1.352e-05
+   256  Sobol       4.400e-07       7.592e-07      5.098e-06
+  1024  grid        5.951e-07       2.410e-06      3.540e-06
+  1024  random      4.512e-07       5.773e-07      3.753e-06
+  1024  Sobol       3.809e-07       4.349e-07      3.261e-06

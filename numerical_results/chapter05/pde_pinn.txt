@@ -1,0 +1,1 @@
+self-test: final loss 2.093e-05, max error 3.702e-05, 1323 loss evaluations

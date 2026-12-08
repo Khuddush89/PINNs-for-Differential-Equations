@@ -1,0 +1,5 @@
+training: 8721 parameters, final mse 1.028e-04, 174.5 s
+test set            DeepONet rel. L2 error   trapezoid (51 sensors)   DeepONet time   trapezoid time
+length scale 0.20      3.046e-02                1.191e-03                0.1212 s        0.0016 s
+length scale 0.05      7.928e-01                7.602e-03                0.1177 s        0.0012 s
+(errors are medians over the 200 test functions)

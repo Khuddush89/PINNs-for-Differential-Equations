@@ -1,0 +1,11 @@
+time factor             S   final loss   max error   error at t = T   evaluations
+t/T                     1   1.381e+01    9.355e-02   4.041e-02        3050
+t/T                    10   1.449e-01    4.914e-03   2.673e-03        3035
+1 - exp(-16 pi^2 t)    10   3.077e-02    4.273e-03   1.717e-03        3072
+ scheme            nx    nt     r = k/h^2   error at t = 0.2
+ FTCS              50   1250    0.4000     1.263e-04
+ FTCS              50    834    0.5995     2.499e+104
+ FTCS              50    800    0.6250     6.489e+123
+ Crank-Nicolson    50     50    10.0000     5.462e-05
+ Crank-Nicolson   100    100    20.0000     1.365e-05
+ Crank-Nicolson   200    200    40.0000     3.412e-06

@@ -1,0 +1,15 @@
+  beta   variant      final loss   rel. L2 error
+     1   soft         4.988e-07    6.491e-04
+     1   hard         2.393e-07    1.821e-04
+    10   soft         1.783e-06    1.926e-03
+    10   hard         1.676e-04    3.209e-03
+    30   soft         2.872e-02    7.527e-01
+    30   hard         8.633e-01    7.819e-01
+    30   marching     3.116e-03    2.141e-03   (10 windows; loss of the last)
+  beta   scheme          nx    Courant   rel. L2 error at t = 1
+     1   upwind          200    0.796     3.203e-03
+     1   Lax-Wendroff    200    0.796     6.032e-05
+    10   upwind          200    0.800     3.096e-02
+    10   Lax-Wendroff    200    0.800     5.927e-04
+    30   upwind          200    0.800     9.004e-02
+    30   Lax-Wendroff    200    0.800     1.778e-03

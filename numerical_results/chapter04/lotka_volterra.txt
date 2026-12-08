@@ -1,0 +1,13 @@
+PINN, plain : final loss 4.639e-04, max error x 4.307e+00, y 4.293e+00
+PINN, causal: final loss 6.216e-07, max error x 1.359e-03, y 1.001e-03
+causal PINN: max deviation of the invariant 3.120e-04
+RK4,  50 steps: max error 3.001e-04, invariant deviation 4.268e-05
+RK4, 100 steps: max error 1.881e-05, invariant deviation 2.397e-06
+RK4, 200 steps: max error 1.180e-06, invariant deviation 1.416e-07
+RK4, 400 steps: max error 7.393e-08, invariant deviation 8.592e-09
+causal PINN against the reference:
+   t      x_PINN    x_ref     y_PINN    y_ref
+   2.5   4.12049   4.12071   1.43886   1.43839
+   5.0   0.79020   0.78995   2.79167   2.79197
+   7.5   1.59126   1.59079   0.74283   0.74267
+  10.0   3.61779   3.61915   3.40281   3.40213

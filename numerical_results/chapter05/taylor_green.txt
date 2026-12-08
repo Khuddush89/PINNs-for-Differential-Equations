@@ -1,0 +1,5 @@
+PINN: final loss 4.121e-07, 3079 loss evaluations
+   t     max err u   max err v   max err p (mean removed)   kinetic energy (exact)
+  0.0    2.776e-17   2.776e-17   2.827e-03                  0.250000 (0.250000)
+  0.5    2.915e-04   3.437e-04   1.033e-03                  0.226200 (0.226209)
+  1.0    4.516e-04   6.231e-04   2.326e-03                  0.204687 (0.204683)

@@ -1,0 +1,26 @@
+problem           seed   final loss   max error   a posteriori bound
+decay              0    9.126e-11    1.082e-06   4.761e-06
+decay              1    5.777e-09    8.862e-06   3.912e-05
+decay              2    5.853e-08    2.837e-05   1.228e-04
+decay              3    4.961e-08    3.058e-05   1.238e-04
+decay              4    5.937e-08    3.648e-05   1.110e-04
+BVP                0    1.036e-07    8.476e-07   8.101e-05
+BVP                1    1.182e-07    1.590e-06   8.559e-05
+BVP                2    2.891e-08    4.455e-07   5.168e-05
+BVP                3    1.059e-07    9.675e-07   7.885e-05
+BVP                4    2.719e-07    1.751e-06   1.623e-04
+logistic plain     0    1.994e-03    9.940e-01   -
+logistic plain     1    1.994e-03    9.940e-01   -
+logistic plain     2    1.994e-03    9.761e-01   -
+logistic plain     3    1.993e-03    9.775e-01   -
+logistic plain     4    1.994e-03    9.746e-01   -
+logistic causal    0    1.123e-07    2.963e-04   -
+logistic causal    1    1.993e-03    9.759e-01   -
+logistic causal    2    1.994e-03    9.940e-01   -
+logistic causal    3    1.994e-03    9.732e-01   -
+logistic causal    4    1.994e-03    9.746e-01   -
+max error over seeds:  min       median    max
+decay                 1.082e-06 2.837e-05 3.648e-05
+BVP                   4.455e-07 9.675e-07 1.751e-06
+logistic plain        9.746e-01 9.775e-01 9.940e-01
+logistic causal       2.963e-04 9.746e-01 9.940e-01

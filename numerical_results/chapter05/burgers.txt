@@ -1,0 +1,10 @@
+PINN: final loss 4.597e-05, 5164 loss evaluations
+      rel. L2 error 1.799e-03, max error 1.642e-02
+      t = 0.25: max error 2.075e-03
+      t = 0.50: max error 3.182e-03
+      t = 1.00: max error 1.642e-02
+finite differences (central, RK4):   n     steps    max error at t = 1
+                                    200      400     2.567e-01
+                                    400      800     4.218e-02
+                                    800     1600     9.418e-03
+                                   1600     4075     2.304e-03

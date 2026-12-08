@@ -1,0 +1,5 @@
+mu = 1  single PINN on [0,8]:                 loss 3.205e-01, error 2.489e+00
+mu = 1  marching,  8 windows of length 1  : max loss 9.694e-07, error 5.561e-05
+mu = 10 marching, 20 windows of length 1  : max loss 2.582e+01, error 4.412e+00
+mu = 10 marching, 40 windows of length 0.5: max loss 4.270e-04, error 2.819e-03
+Radau reference for mu = 10: 9403 steps, 66240 evaluations (rtol 1e-12)

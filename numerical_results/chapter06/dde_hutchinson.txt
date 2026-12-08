@@ -1,0 +1,7 @@
+RK4 + Hermite:  h      max error   (reference h = 0.001)
+             0.10    1.086e-06
+             0.05    6.814e-08
+single PINN on [0, 15]:  final loss 2.454e-02, max error 1.419e+00, 19 s
+method-of-steps PINN:    29133 evaluations, max error 8.860e-05, 22 s
+method-of-steps PINN, max error on [k, k+1] for k = 0, 3, 6, 9, 12, 14:
+    1.4e-05 2.1e-05 8.5e-06 1.7e-05 6.4e-05 3.5e-05

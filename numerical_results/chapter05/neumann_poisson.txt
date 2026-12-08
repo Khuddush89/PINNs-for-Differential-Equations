@@ -1,0 +1,7 @@
+variant                    final loss   max error   evaluations
+all soft                   7.115e-06    1.860e-03   3048
+Dirichlet hard             1.887e-06    7.388e-05   3062
+five-point with ghost points:  h      unknowns   max error
+                              1/16       255     6.320e-03
+                              1/32      1023     1.576e-03
+                              1/64      4095     3.939e-04

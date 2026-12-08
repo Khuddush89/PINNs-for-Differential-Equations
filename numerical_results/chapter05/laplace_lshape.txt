@@ -1,0 +1,7 @@
+PINN (2047 points): final loss 3.600e-04, max error 8.921e-02,
+      max error for r > 0.25: 3.635e-02
+five-point FD:  h       unknowns   max error   max error for r > 0.25
+              1/8         161    2.011e-02   9.355e-03
+              1/16        705    1.303e-02   4.203e-03
+              1/32       2945    8.298e-03   1.702e-03
+              1/64      12033    5.249e-03   6.831e-04

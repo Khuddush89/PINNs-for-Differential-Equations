@@ -1,0 +1,4 @@
+disc:      max |u - g| on boundary = 1.7e-16
+square:    max |u| on boundary     = 0.0e+00
+IVP:       u(0) = 2.000000,  u'(0) = -1.000000
+mixed BVP: u(0) = 1.000000,  u'(1) = 2.8e-17

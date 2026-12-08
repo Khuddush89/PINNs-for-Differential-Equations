@@ -1,0 +1,5 @@
+PINN: final loss 2.535e-06, 4875 loss evaluations, max error 5.713e-03, at t = 3: 5.713e-03
+FTCS:   h       k        steps    max error at t = 3
+      0.200   0.015957      188    4.230e-03
+      0.100   0.004000      750    1.065e-03
+      0.050   0.001000     3000    2.666e-04

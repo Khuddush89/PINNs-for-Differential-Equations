@@ -1,0 +1,9 @@
+method                points   final loss   max error    rel. L2     evaluations
+PINN, soft BC         256    1.778e-05    6.426e-03    1.517e-03    3030
+PINN, hard BC         256    4.400e-07    5.098e-06    1.516e-06    3076
+PINN, soft BC        1024    2.800e-05    6.809e-03    1.621e-03    3036
+PINN, hard BC        1024    3.809e-07    3.261e-06    1.205e-06    3068
+five-point FD, h = 1/16   225        -       3.219e-03
+five-point FD, h = 1/32   961        -       8.036e-04
+five-point FD, h = 1/64  3969        -       2.008e-04
+hard PINN (1024 points): max |r| on a 201 x 201 grid 4.878e-03, bound max|r|/8 = 6.097e-04

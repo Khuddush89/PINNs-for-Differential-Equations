@@ -1,0 +1,8 @@
+logistic, plain : final loss 1.994e-03, max error 9.940e-01, u(10) = 0.0260
+logistic, causal: final loss 1.123e-07, max error 2.963e-04, u(10) = 0.9996
+Riccati u' = 1 + u^2:
+   T      tan T      final loss    max error   relative
+  1.00    1.5574   8.335e-08     3.499e-05   2.25e-05
+  1.40    5.7979   1.681e-06     6.817e-04   1.18e-04
+  1.50   14.1014   2.159e-05     7.642e-02   5.42e-03
+  1.55   48.0785   1.082e-04     1.240e+01   2.58e-01

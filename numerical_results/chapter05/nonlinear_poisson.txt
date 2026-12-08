@@ -1,0 +1,5 @@
+PINN: final loss 6.827e-07, max error 4.278e-06, 3068 loss evaluations
+FD + Picard:  h      iterations   max error
+             1/16       15       2.393e-03
+             1/32       14       5.913e-04
+             1/64       14       1.474e-04

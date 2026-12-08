@@ -1,0 +1,12 @@
+partial sums of the power series at t = 1, alpha = 0.5:
+    S_20 = -2.852e+01, S_40 = -9.145e+03, S_60 = -3.317e+06
+alpha = 0.5: collocation K = 40 vs K = 30: 5.6e-17, u(1) = 0.6987392302
+   Adams PC, N =   64:      max error 2.681e-04
+   Adams PC, N =  256:      max error 3.141e-05
+   Adams PC, N = 1024:      max error 3.815e-06
+   Gauss-Jacobi PINN:        max error 3.640e-04 (final loss 1.02e-07, 10 s)
+alpha = 0.75: collocation K = 40 vs K = 30: 0.0e+00, u(1) = 0.7368366702
+   Adams PC, N =   64:      max error 9.689e-05
+   Adams PC, N =  256:      max error 8.294e-06
+   Adams PC, N = 1024:      max error 7.253e-07
+   Gauss-Jacobi PINN:        max error 4.514e-05 (final loss 4.38e-08, 8 s)

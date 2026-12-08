@@ -1,0 +1,18 @@
+Euler
+  h = 0.10000  error = 2.4908e-01  order =    -  
+  h = 0.05000  error = 1.2997e-01  order = 0.9384
+  h = 0.02500  error = 6.6436e-02  order = 0.9681
+  h = 0.01250  error = 3.3594e-02  order = 0.9838
+  h = 0.00625  error = 1.6893e-02  order = 0.9918
+Heun
+  h = 0.10000  error = 8.4020e-03  order =    -  
+  h = 0.05000  error = 2.1815e-03  order = 1.9454
+  h = 0.02500  error = 5.5577e-04  order = 1.9728
+  h = 0.01250  error = 1.4025e-04  order = 1.9864
+  h = 0.00625  error = 3.5229e-05  order = 1.9932
+RK4
+  h = 0.10000  error = 4.1686e-06  order =    -  
+  h = 0.05000  error = 2.7161e-07  order = 3.9400
+  h = 0.02500  error = 1.7332e-08  order = 3.9700
+  h = 0.01250  error = 1.0946e-09  order = 3.9850
+  h = 0.00625  error = 6.8769e-11  order = 3.9925

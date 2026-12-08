@@ -1,0 +1,13 @@
+u(0) = 1 (smooth solution cos t):
+    lam     final loss   max |r| (test)   max error   max|r|/lam
+    1e+01   1.582e-07    1.282e-03       4.234e-05   1.282e-04
+    1e+03   3.585e-06    6.752e-03       6.491e-06   6.752e-06
+    1e+05   5.387e-02    8.384e-01       8.381e-06   8.384e-06
+classical methods for lam = 1e5, u(0) = 1:
+  RK4, 50000 steps (h lam = 4.0): max error overflow (unstable)
+  RK4, 80000 steps (h lam = 2.5): max error 2.894e-10
+  implicit Euler, 20 steps (h = 0.10): max error 4.987e-07
+  implicit Euler, 200 steps (h = 0.01): max error 4.999e-08
+u(0) = 2, lam = 1000 (initial layer e^{-1000 t}):
+  trial factor t             : final loss 3.159e+00, max error 7.491e-01
+  trial factor 1-exp(-1000t) : final loss 1.210e-04, max error 3.963e-05

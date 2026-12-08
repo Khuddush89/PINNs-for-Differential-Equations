@@ -1,0 +1,36 @@
+A1  perceptron for OR, w=0, b=0, eta=1, output 1 if z>0
+    epoch 1: w = [0. 1.], b = 1, mistakes = 1
+    epoch 2: w = [1. 1.], b = 1, mistakes = 2
+    epoch 3: w = [1. 1.], b = 0, mistakes = 1
+    epoch 4: w = [1. 1.], b = 0, mistakes = 0
+A2  parameters of 3-50-50-50-2: 5402
+A5  z = 0.800000, sigma(z) = 0.689974
+A6  hat at -0.5, 0, 0.3, 2: [0.5, 1, 0.7, 0]
+A7  u(0) = 1.586351
+A8  f(1) = 0.841471, f'(1) = 2.223244
+A9  x_3 = 0.216000
+A11 Glorot bound (50,50) = 0.244949, He std (100) = 0.141421
+B1  1-1-1 network, x=2, t=1
+    a1 = 0.761594, yhat = 1.242391, L = 0.029377
+    delta2 = 0.242391, dL/dw2 = 0.184604, delta1 = 0.152697, dL/dw1 = 0.305394
+B2  central difference dL/dw1 = 0.30539428, error = 2.1e-08
+B3  u_xxx(0.5): autograd = 10.973013, formula = 10.973013
+B4  grad = (18.778112, 8.389056)
+B5  f = 3.467401, grad = (0.000000, 3.141593)
+B6  eigenvalue moduli = [0.5 0.5]
+B7  eta* = 0.076923, rate = 0.923077
+B8  after (x=3): w = 0.930000
+B8  after (x=2): w = 1.134000
+B8  after (x=1): w = 1.177300
+B10 k >= 10 ln 99 = 45.951
+B11 max |net - x^3| = 0.141056 at x = 0.7638
+B12 Hessian = [[4.0, 2.0], [2.0, 12.0]]
+C1  max |I_4 x^2 - x^2| = 0.015625, bound h^2/8 max|f''| = 0.015625
+C5  heavy ball eta=0.04 beta=0.5: f after 50 steps = 6.002e-05
+C5  Nesterov   eta=0.04 beta=0.5: f after 50 steps = 8.675e-05
+C6  Adam on Rosenbrock, k=1000: x = (0.0674, 0.0040), f = 8.698e-01
+C6  Adam on Rosenbrock, k=5000: x = (1.0000, 1.0000), f = 1.678e-17
+C7  eta = 0.111111, beta = 0.444444, rate = 0.666667
+C8  1 hidden layer(s) of width 20, 2000 Adam steps: MSE = 4.090e-06
+C8  2 hidden layer(s) of width 20, 2000 Adam steps: MSE = 7.200e-06
+C10 smallest L with 4^-L < 1e-6: 10

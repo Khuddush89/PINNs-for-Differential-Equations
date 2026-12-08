@@ -1,0 +1,12 @@
+(a) y' = -a b y:  seed   a          b          a b
+                    0    1.655575   1.208025   1.999976
+                    1    0.737408   2.712195   1.999996
+                    2    4.351462   0.459613   1.999989
+                    3    0.487749   4.100404   1.999969
+                    4    1.142012   1.751293   1.999998
+(b) least squares: p = 1.9893 (+-0.722), q = 0.9166 (+-0.847); true p = 2.5, q = 1.5
+    data misfit (rms): LS 7.89e-03, true parameters 8.18e-03
+    rates from LS: 0.7250, 1.2643; singular values of J: 1.577e+00, 7.333e-03, ratio 215
+    PINN seed 0: p = 3.1033, q = 2.2250, rates 1.1244, 1.9789, data misfit (rms) 7.92e-03
+    PINN seed 1: p = 3.1472, q = 2.2761, rates 1.1262, 2.0210, data misfit (rms) 7.92e-03
+    PINN seed 2: p = 3.4352, q = 2.6183, rates 1.1415, 2.2936, data misfit (rms) 7.94e-03

@@ -1,0 +1,7 @@
+ seed   inverse oscillator: c    k           domain decomposition: single PINN   cPINN
+   0                      0.390621  4.000225                         3.411e-02       1.795e-04
+   1                      0.390898  4.000277                         1.492e-02       1.278e-04
+   2                      0.390857  4.000156                         2.723e-02       4.969e-04
+   3                      0.390865  4.000254                         9.913e-03       8.955e-05
+   4                      0.390805  4.000169                         2.992e+00       2.202e-04
+ range of c: 0.3906-0.3909; range of k: 4.0002-4.0003; max/min error: single 301.9, cPINN 5.5

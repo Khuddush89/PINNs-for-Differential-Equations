@@ -1,0 +1,9 @@
+one training: final loss 1.576e-05, 5154 loss evaluations
+ kappa   max error over [0,1]^2
+  0.10   1.364e-02
+  0.25   1.140e-03
+  0.50   4.180e-04
+  0.75   4.543e-04
+  1.00   1.264e-03
+ identification, true kappa 0.3: estimate 0.298424, 13 network evaluations of 20 points
+ identification, true kappa 0.7: estimate 0.697246, 11 network evaluations of 20 points

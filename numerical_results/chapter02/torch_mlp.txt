@@ -1,0 +1,3 @@
+act    final loss   max err u   max err u_x   max err u_xx
+tanh   2.217e-06   3.675e-03   1.863e-01     3.207e+00
+ReLU   1.426e-05   1.766e-02   6.206e-01     9.870e+00

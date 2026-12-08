@@ -1,0 +1,7 @@
+PINN: final loss 7.536e-07, 5138 loss evaluations
+      max |h - h_exact| 1.039e-03, at t = 2: 1.039e-03
+      max error in |h| 5.876e-04, mass on [-5,7] at t = 0, 2: 1.9999, 1.9999
+split-step Fourier on [-20, 20):   n      dt      max error at t = 2
+                                   256   0.0100    1.576e-05
+                                   256   0.0050    3.940e-06
+                                   512   0.0025    9.848e-07

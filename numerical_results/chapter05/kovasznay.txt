@@ -1,0 +1,4 @@
+lambda = -1.810098
+formulation        final loss   max err u   max err v   max err p    max |div u|   evals
+primitive          1.212e-04    1.573e-02   9.616e-03   5.134e-02    4.388e-02     4593
+stream             1.304e-05    5.915e-03   3.791e-03   1.486e-02    5.329e-15     4586

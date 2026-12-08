@@ -1,0 +1,9 @@
+(a) Dirichlet, hard: final loss 1.036e-07, max error 8.476e-07
+(b) Robin, soft:     final loss 7.074e-07, max error 1.408e-05
+finite differences for (a):
+    n      h        max error   ratio
+    10  0.10000   7.499e-03   
+    20  0.05000   1.869e-03   4.01
+    40  0.02500   4.669e-04   4.00
+    80  0.01250   1.167e-04   4.00
+   160  0.00625   2.917e-05   4.00

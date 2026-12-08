@@ -1,0 +1,11 @@
+N = 16 points:   discrepancy   min distance   fill distance
+  grid           0.0114        0.2500         0.1768
+  random         0.0395        0.0153         0.5475
+  LHS            0.0026        0.0896         0.3111
+  Sobol          0.0018        0.1038         0.2613
+rms error of the mean of r^2 (exact 0.572761), 50 seeds:
+     N      grid        random       LHS          Sobol
+     16  1.041e-02  1.393e-01  3.304e-02  1.353e-02
+     64  2.609e-03  6.644e-02  1.746e-02  2.026e-03
+    256  6.525e-04  3.887e-02  9.897e-03  3.455e-04
+   1024  1.631e-04  1.656e-02  4.584e-03  4.788e-05

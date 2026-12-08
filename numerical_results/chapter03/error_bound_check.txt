@@ -1,0 +1,9 @@
+(a) Poisson, hard constraints, width 20, depth 2
+  N  train loss ||r||^2   ||e||     ||r||/pi^2 ||e'||    ||r||/pi  max|e|    max|r|/8
+  4  4.930e-30  6.072e-01 7.578e-03 7.895e-02  4.494e-02 2.480e-01 1.080e-02 3.904e-01
+  8  1.445e-04  1.281e-02 4.373e-04 1.147e-02  3.588e-03 3.603e-02 6.712e-04 8.111e-02
+  16 4.233e-04  2.279e-03 7.498e-05 4.837e-03  1.233e-03 1.520e-02 1.636e-04 3.708e-02
+  64 6.713e-04  8.747e-04 8.101e-05 2.997e-03  1.265e-03 9.414e-03 1.575e-04 1.960e-02
+(b) ODE u' = -u on [0,2], network of pinn_ode.py
+  max|e| = 6.476e-04,  min of bound - |e| = 0.000e+00
+  max of sharp bound = 1.828e-03,  crude Gronwall bound (L = 1) = 3.116e-02

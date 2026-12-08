@@ -1,0 +1,5 @@
+ noise   estimate of kappa   relative error   final loss
+ 0.00      0.202246          1.12e-02       3.742e-05
+ 0.01      0.200648          3.24e-03       4.265e-05
+ CN fit (h = k = 0.01), noise 0.00: kappa = 0.199984, 14 forward solves
+ CN fit (h = k = 0.01), noise 0.01: kappa = 0.200179, 14 forward solves

@@ -1,0 +1,4 @@
+line: y = 1.0200 + 1.9900 x,  SSE = 0.0990
+Legendre coefficients: [1.175201 1.103638 0.357814]
+max |e^x - q(x)| = 0.08163
+max |e^x - Taylor| = 0.21828

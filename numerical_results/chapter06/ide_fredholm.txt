@@ -1,0 +1,5 @@
+        trapezoid (N = 100)            |  PINN
+  lam   max error   cond. number       |  max error   c = int s u ds
+  1.0   3.783e-05   1.47e+02           |  3.492e-06   1.000000
+  7.9   1.312e-02   1.11e+04           |  1.058e-03   0.999733
+  8.0   1.646e+00   1.39e+06           |  1.649e+00   0.587788

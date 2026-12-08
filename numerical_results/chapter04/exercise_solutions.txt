@@ -1,0 +1,31 @@
+A1: N = 0.380797, N' = 0.419974, u(5) = 1.903985, u'(5) = 0.590784
+A2: c = -0.230769, u(2) = 0.538462, exact 0.509158
+A6: eps = 1: 1.000000, 0.904837, 0.818731, 0.740818; eps = 10: 1.000000, 0.367879, 0.135335, 0.049787
+A7: Euler h <= 0.040000, RK4 h <= 0.055706
+A8: implicit Euler u_1 = 0.009901, explicit Euler u_1 = -99
+A9: drift at t = 0.2: 12.305782, relative 0.623418
+A10: U_1 = 0.049383, U_2 = 0.061728
+A12: V(2,2) = 0.613706
+B11: R(-100) trapezoidal = -0.960784, implicit Euler = 0.009901; errors at t = 1: trapezoidal 6.706e-01, implicit Euler 1.766e-02
+B12: n = 100: Euler 2.418e+00, RK4 1.881e-05
+     n = 200: Euler 1.220e+00 (order 0.99), RK4 1.180e-06 (order 3.99)
+     n = 400: Euler 5.450e-01 (order 1.16), RK4 7.393e-08 (order 4.00)
+     n = 800: Euler 2.538e-01 (order 1.10), RK4 4.628e-09 (order 4.00)
+B8: theta = 2.357551, 8.507200; u(1/2) = 0.328952, 2.895531
+C2: (1/10) int_0^10 r^2 dt = 0.001869
+C8: c0 = 3.971222, c1 = 0.000000, u(1/2) = 0.992806 (exact 1)
+B1: k = 50, 256 points: loss 3.548e-06, max error 4.916e-05
+B2: Riccati T = 1.5, width 64, 201 points: loss 2.857e-06, max error 1.646e-02
+B3: logistic, causal eps = 1: loss 1.994e-03, max error 9.940e-01; eps = 100: loss 1.179e-07, max error 2.667e-04
+B4: oscillator, 4 windows of 2 periods: max error 2.318e-03
+B5: pendulum, 10 windows of length 1: max error 2.638e-04
+B6: Robin penalty weight 100: loss 6.138e-06, max error 3.920e-05
+B7: eps = 0.005, 401 points: loss 3.797e-05, max error 1.009e-02
+B8: Bratu lambda = 2, PINN: loss 7.196e-08, error to branch 1 1.739e-06
+B9: 5% noise: estimates 0.9843, 0.4976, 1.0066, 0.5065; largest relative error 1.57e-02
+B10: SIR, causal PINN, direct: max error 9.120e-01, peak I = 0.0100 at t = 0.00; log I: max error 6.378e-04, peak I = 0.3036 at t = 5.33
+     reference peak I = 0.3038 at t = 5.33
+C1: hard factor (t/T)^2: loss 1.113e-06, max error 5.249e-05
+C3: naive: loss 3.902e-06, max error 3.142e+00; corrected: loss 2.775e-07, max error 6.296e-06
+C6: k in [0.5, 10]: k = 0.5: 9.841e-04, k = 2: 3.503e-04, k = 5: 3.118e-04, k = 10: 4.219e-04
+C7: van der Pol mu = 5 on [0,12]: L = 1: max error 5.330e-04; L = 0.5: max error 1.339e-04

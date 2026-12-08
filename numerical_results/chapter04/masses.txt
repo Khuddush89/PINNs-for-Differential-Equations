@@ -1,0 +1,4 @@
+PINN: final loss 4.832e-05, max error 2.113e-03, max energy deviation 4.718e-03
+RK4, n =  50: max error 9.803e-05
+RK4, n = 100: max error 6.250e-06
+RK4, n = 200: max error 3.932e-07

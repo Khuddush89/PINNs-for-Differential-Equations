@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the book it accompanies."
+title: "PINNs-for-Differential-Equations: companion code for the book Physics-Informed Neural Networks for Differential Equations"
+type: software
+authors:
+  - family-names: Khuddush
+    given-names: Mahammad
+    affiliation: "Department of Mathematics, Vignan's Institute of Information Technology (Autonomous), Visakhapatnam, India"
+repository-code: "https://github.com/Khuddush89/PINNs-for-Differential-Equations"
+url: "https://github.com/Khuddush89/PINNs-for-Differential-Equations"
+license: MIT
+keywords:
+  - physics-informed neural networks
+  - PINNs
+  - differential equations
+  - scientific machine learning
+  - PyTorch
+preferred-citation:
+  type: book
+  title: "Physics-Informed Neural Networks for Differential Equations: Mathematical Foundations, Algorithms and Python Implementations"
+  authors:
+    - family-names: Khuddush
+      given-names: Mahammad

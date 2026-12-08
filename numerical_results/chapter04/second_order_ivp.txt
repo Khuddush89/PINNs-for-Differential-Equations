@@ -1,0 +1,5 @@
+formulation          final loss    max error in u
+second-order soft    1.700e-06     3.795e-05
+second-order hard    2.921e-05     6.076e-04
+system soft          2.874e-06     4.873e-04
+system hard          1.264e-05     1.663e-03

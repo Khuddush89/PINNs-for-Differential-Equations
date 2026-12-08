@@ -1,0 +1,5 @@
+n = 10: Euler error 1.920e-02, RK4 error 3.332e-07
+n = 20: Euler error 9.394e-03, RK4 error 1.998e-08
+n = 40: Euler error 4.647e-03, RK4 error 1.223e-09
+FD, -u'' = pi^2 sin(pi x), n = 50: max error 3.291e-04
+shooting: slope u'(0) = 3.1415926537 (exact pi) after 1 secant steps

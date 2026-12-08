@@ -1,0 +1,4 @@
+1021 collocation points in the disk, 200 on the circle
+variant   final loss   max error    max error on the circle
+soft      2.936e-07    5.556e-04    5.556e-04
+hard      2.807e-08    9.049e-06    0.000e+00

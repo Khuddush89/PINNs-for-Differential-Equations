@@ -1,0 +1,8 @@
+PINN: final loss 7.301e-02, max error 3.231e-01, max error for x < 0.9: 2.671e-01
+finite differences:  h      scheme    cell Peclet   max error   max error for x < 0.9
+                   1/32    central     1.562      2.626e-01   2.258e-03
+                   1/32    upwind      1.562      1.978e-01   3.379e-03
+                   1/64    central     0.781      8.664e-02   2.509e-05
+                   1/64    upwind      0.781      1.803e-01   1.340e-03
+                   1/128   central     0.391      1.960e-02   1.875e-05
+                   1/128   upwind      0.391      1.054e-01   5.054e-04

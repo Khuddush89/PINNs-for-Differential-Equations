@@ -1,0 +1,8 @@
+   k    final loss    rel. L2 error
+   1    7.127e-04     1.218e-04
+   2    3.618e+00     4.446e-02
+   4    4.116e+03     1.954e+00
+   8    1.577e+05     5.374e+00
+remedy: sine activation and learning rate 1e-2
+   4    5.405e-02     5.294e-04
+   8    1.934e+05     2.633e+00

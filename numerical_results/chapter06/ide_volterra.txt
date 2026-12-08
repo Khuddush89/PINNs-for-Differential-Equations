@@ -1,0 +1,5 @@
+trapezoidal scheme:   h      max error      RK4 on the ODE system: max error
+                    0.100    5.450e-03                          2.342e-05
+                    0.050    1.366e-03                          1.471e-06
+                    0.025    3.416e-04                          9.204e-08
+PINN (30-point Gauss-Legendre): final loss 2.867e-06, max error 8.747e-04, 26 s

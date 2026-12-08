@@ -1,0 +1,7 @@
+RK4 + Hermite:   h      max error   order    (reference h = 1/2000)
+              0.1000   4.354e-06   
+              0.0500   1.484e-07   4.87
+              0.0250   3.214e-09   5.53
+              0.0125   3.168e-10   3.34
+PINN: final loss 3.445e-06, max error 3.378e-04, 9 s
+derivative jumps: t = 1 (y = 0 there) and t = 2.1760, where t - 1 - y(t)^2/2 = 1

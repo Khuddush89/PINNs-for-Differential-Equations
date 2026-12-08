@@ -1,0 +1,8 @@
+shifted Grunwald-Letnikov FD:   M     max error   order
+                                16    1.515e-02   
+                                32    7.554e-03   1.00
+                                64    3.771e-03   1.00
+                               128    1.884e-03   1.00
+                               256    9.414e-04   1.00
+PINN (a), GL on the grid M = 64: final loss 2.046e-05, max error 2.862e-03
+PINN (b), mesh-free Gauss-Jacobi: final loss 4.470e-08, max error 1.441e-05

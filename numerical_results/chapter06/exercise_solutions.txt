@@ -1,0 +1,24 @@
+A1  Gamma(1/2), Gamma(3/2), Gamma(5/2), B(1/2,1/2): 1.772454 0.886227 1.329340 3.141593
+A2  I^0.5 t^2 = 2 t^2.5/Gamma(3.5) = 0.601802 t^2.5, I^1.5 t^2 = 0.171943 t^3.5
+A3  RL D^0.5 of 1 at t = 1: 1/Gamma(0.5) = 0.564190
+A4  D^0.5 t^2 = 2/Gamma(2.5) t^1.5 = 1.504506 t^1.5
+A5  E_1/2(-0.5) = e^0.25 erfc(0.5) = 1.284025 x 0.479500 = 0.615690; series 0.615690
+A6  L1 weights b_j, alpha = 0.25: 1.000000 0.681793 0.597714 0.548920
+A7  GL weights, alpha = 0.5: 1.0000000 -0.5000000 -0.1250000 -0.0625000 -0.0390625
+A8  y(1) = 0, y(1.5) = -0.375000, y(2) = -0.500000
+A9  b = 0.1: lambda = W0(-0.1) = -0.111833, check -0.111833
+A10 y = cos t, y(1) = 0.540302
+A11 pantograph a = 0, b = 1, q = 1/2: c_0..c_4 = 1.0000000 1.0000000 0.2500000 0.0208333 0.0006510
+A12 GL at t_1 for u = t: relative error 1 - Gamma(1.5) = 0.113773
+A13 x0 = -46.051702, x1 = 10.596635, length 56.648337, terms 114
+A14 y = f + lam c x, c = int s f + lam c/3: eigenvalue lam = 3
+B2  alpha = 1.5, u = 1 + t, t = 1: RL = 1/Gamma(-0.5) + 1/Gamma(0.5) = -0.282095 + 0.564190 = 0.282095
+B3  E_1.5(-1) = 0.396629
+B4  L1 at t_1 for t^2: ratio (2 - alpha)/2 = 0.750000
+B6  E_0.5(-10^0.5) = 0.170578, asymptotic 10^-0.5/Gamma(0.5) = 0.178412, e^10 erfc(sqrt10) = 0.170578
+B7  tau = 2: critical b = pi/4 = 0.785398, period 4 tau = 8
+B8  real roots lambda = 1 (g = 0.0e+00) and 2.616138; g'(1) = -1
+B9  y1 = 0.995012, cos(0.1) = 0.995004
+B10 kappa = ln(2)/ln(0.5) = -1.0; t y(t): t = 10 1.307630, 20 1.372900, 40 1.407208
+B11 lam(1 + lam) < 1 iff lam < 0.618034; inclusion needs lam <= 0.5
+B12 one-point Gauss-Jacobi: node 2/3, weight 2; D^0.5 t^2 at 1 = 8/(3 sqrt(pi)) = 1.504506

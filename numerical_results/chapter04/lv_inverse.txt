@@ -1,0 +1,7 @@
+final loss 1.784e-04
+parameter   true     estimate   relative error
+    a       1.00    0.99683     3.17e-03
+    b       0.50    0.49950     1.00e-03
+    c       1.00    1.00132     1.32e-03
+    d       0.50    0.50129     2.59e-03
+max error of the reconstructed x, y: 2.152e-02

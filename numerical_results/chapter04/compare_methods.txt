@@ -1,0 +1,11 @@
+problem            method                   max error   evaluations   time (s)
+decay              PINN                     1.082e-06       232064    5.3
+decay              RK4, n = 10              3.332e-07           40    0.00026
+BVP                PINN                     8.476e-07       206346    9.3
+BVP                FD, n = 160              2.917e-05          159    1.4
+BVP                shooting, n = 20         3.432e-07          240    0.00086
+Lotka-Volterra     PINN (causal)            1.359e-03      1500200    20
+Lotka-Volterra     RK4, n = 100             1.881e-05          400    0.0051
+Prothero-Robinson  PINN                     8.381e-06       854250    5.6
+Prothero-Robinson  implicit Euler, n = 20   4.987e-07           20    2.9e-05
+Prothero-Robinson  RK4, n = 80000           2.894e-10       320000    1.4

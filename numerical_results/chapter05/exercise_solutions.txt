@@ -1,0 +1,20 @@
+A2  five-point Laplacian of sin(pi x) sin(pi y) at (1/2,1/2), h = 1/4:
+    -Delta_h u = 18.745166, exact 19.739209, ratio 0.949641, formula 0.949641
+A4  FTCS limit k <= h^2/(2 kappa) = 0.012500
+A5  CFL: k <= h/beta = 0.0010472, at least 955 steps
+A6  u(1/2, 0.1) = 0.372638  (terms 0.372708, 6.94e-05)
+A7  d'Alembert u(1,1) = 0.509158
+A9  Re = 40: lambda = -0.963741, sqrt = 20.963741
+A9  Re = 100: lambda = -0.393238, sqrt = 50.393238
+A10 phi_0(1) = exp(1/(pi nu)) = exp(100.0) = 2.688e+43
+A12 n = 10: d = 6 -> 1000000 unknowns, 8 MB; d = 10 -> 1e+10 unknowns, 80 GB
+B1  CN: 50 steps x 8 x 49 = 19600 operations (tridiagonal elimination)
+B3  energy norm of sin(pi x) cos(pi t): sqrt(pi^2/2) = 2.221441
+B4  upwind numerical diffusion D = beta h (1 - c)/2 = 0.002500
+B5  Lax-Wendroff |g|^2 = 0.769600, |g| = 0.877268; upwind |g| = 0.824621
+B6  disk bound R^2/(2d) max|r| = 2.50e-04
+B7  slit: alpha = 1/2, ratio 2^(1/2) = 1.414214; L-shape 2^(2/3) = 1.587401
+B10 u(1/2,0.5) = 0.372708, u(1/2,1) = 0.138911, kappa = 0.200000
+B11 shock width 4 nu artanh(0.9) = 0.018745 (artanh 0.9 = 1.472219)
+B12 central FD needs h < 2 nu = 0.0063662: n > 314.16, n = 315
+A14 mean of sinh(pi y) sin(pi x)/sinh(pi) on the circle (64-point rule) = 0.199268, centre value 0.199268

@@ -1,0 +1,3 @@
+ noise   PINN estimate   rel. error   |   least-squares fit   rel. error
+ 0.00      0.587420      2.10e-02   |       0.600000       2.06e-10
+ 0.01      0.588126      1.98e-02   |       0.599886       1.90e-04

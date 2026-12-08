@@ -1,0 +1,12 @@
+at initialisation: L_r = 4.982e+01, L_b = 2.241e-02
+  ||grad L_r|| = 8.273e+00,  ||grad L_b|| = 5.388e-01
+  max|grad L_r| = 2.500e+00,  mean|grad L_b| = 1.243e-02,  lam_hat = 201.05
+fixed weight lam = 1:
+   |u| at boundary = 5.580e-04, max error = 5.580e-04
+adaptive weight (alpha = 0.1, every 100 iterations):
+   iteration    0: lam_hat =    201.05, lam =    21.00
+   iteration 1000: lam_hat = 112667.65, lam = 27711.62
+   iteration 2900: lam_hat = 3927666.43, lam = 160381880.32
+   final lam = 160381880.32, |u| at boundary = 1.472e-08, max error = 4.595e-02
+adaptive weight capped at lam <= 100:
+   final lam = 96.24, |u| at boundary = 4.610e-06, max error = 1.396e-04

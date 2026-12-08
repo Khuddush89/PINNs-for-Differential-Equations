@@ -1,0 +1,7 @@
+five-point Poisson, h = 1/16: max error 3.219e-03
+five-point Poisson, h = 1/32: max error 8.036e-04
+five-point Poisson, h = 1/64: max error 2.008e-04
+Crank-Nicolson heat, h = k = 0.02, t = 0.1: error 1.078e-03
+leapfrog wave, c k/h = 1: error 1.110e-15
+Burgers (Cole-Hopf), t = 0.5: 0.592770 0.000000 -0.592770
+  check with 8001 nodes:      0.592770 0.000000 -0.592770

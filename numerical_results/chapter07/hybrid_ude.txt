@@ -1,0 +1,7 @@
+grey box: final misfit 1.540e-04, training 62.4 s
+black box: final misfit 1.107e-04, training 52.1 s
+test y(0)   t = 10: exact     grey box   black box
+   0.5             2.3498     0.2078     0.1589
+   3.5             2.6370     2.6157     2.8017
+max |g_theta - g| on [0, 2.6]: 8.638e-02;  on [2.6, 4]: 2.775e-02
+max |h_theta - (-0.5y + g)| on [0, 2.6]: 9.800e-02;  on [2.6, 4]: 3.772e-01

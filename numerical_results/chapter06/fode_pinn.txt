@@ -1,0 +1,12 @@
+alpha = 0.5:  variant                 final loss   evals   max error   time (s)
+     L1-fPINN, uniform             3.805e-07    3250   2.698e-02      3.4
+     L1 scheme on the same grid                    max error   2.213e-02
+     L1-fPINN, graded              1.580e-04    3222   4.834e-03      2.6
+     L1 scheme on the same grid                    max error   5.324e-04
+     Gauss-Jacobi PINN in s = t^a  6.273e-08    3250   1.930e-04      8.2
+alpha = 0.8:  variant                 final loss   evals   max error   time (s)
+     L1-fPINN, uniform             1.133e-06    3124   4.424e-03      2.3
+     L1 scheme on the same grid                    max error   4.412e-03
+     L1-fPINN, graded              6.413e-06    3218   1.531e-03      2.3
+     L1 scheme on the same grid                    max error   1.457e-03
+     Gauss-Jacobi PINN in s = t^a  1.521e-09    3251   8.886e-06      9.0

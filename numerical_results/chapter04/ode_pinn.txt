@@ -1,0 +1,2 @@
+final loss 2.394e-08 after 2251 evaluations
+max error  2.024e-05

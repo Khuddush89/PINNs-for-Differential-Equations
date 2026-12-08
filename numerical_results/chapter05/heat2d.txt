@@ -1,0 +1,5 @@
+PINN: final loss 7.135e-05, 4612 loss evaluations, max error on [0,1]^2 x [0,0.1] 1.328e-04
+Crank-Nicolson:  h      k       unknowns   steps   max error at t = 0.1
+              1/16    0.0100      225      10     3.345e-04
+              1/32    0.0050      961      20     8.450e-05
+              1/64    0.0025     3969      40     2.118e-05

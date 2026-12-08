@@ -1,0 +1,6 @@
+single PINN on [0,10]: loss 7.858e-02, max error 5.620e+00, energy deviation 1.992e-01
+time marching, 5 windows: max error 3.757e-04, energy deviation 1.632e-04
+RK4, 100 steps: max error 2.823e-06, energy deviation 2.135e-06
+RK4, 200 steps: max error 2.911e-07, energy deviation 9.840e-08
+RK4, 400 steps: max error 2.287e-08, energy deviation 5.051e-09
+small-angle solution 2.5 cos t differs from theta by up to 4.800

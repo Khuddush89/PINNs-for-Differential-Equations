@@ -1,0 +1,5 @@
+method        parameters   max error   max error x < 0.5   x > 0.5   time (s)
+single PINN     921        2.017e-01   1.371e-01           2.017e-01    12.0
+cPINN           534        2.653e-02   1.092e-02           2.653e-02    15.5
+XPINN           534        6.398e-01   6.211e-01           6.398e-01    19.7
+five-point FD     9801 unknowns  1.362e-03   0.030 s

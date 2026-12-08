@@ -1,0 +1,4 @@
+E_1(1) - e         = 0.0e+00
+E_2(-4) - cos 2    = 0.0e+00
+L1, N = 100, D^0.5 t^2 at t = 1: error 4.597e-04
+Gauss-Jacobi, 8 nodes:           error 8.9e-16

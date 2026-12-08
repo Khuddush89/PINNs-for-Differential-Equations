@@ -1,0 +1,4 @@
+true nu = 3.183099e-03
+ noise   estimate of nu   relative error   final loss
+ 0.00    3.220670e-03     1.180e-02      1.229e-05
+ 0.01    3.232506e-03     1.552e-02      4.828e-05

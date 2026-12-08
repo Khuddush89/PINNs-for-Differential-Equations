@@ -1,0 +1,5 @@
+PINN: final loss 2.023e-05, 4592 loss evaluations, max error at t = 2: 1.373e-02
+Crank-Nicolson:   h       k      max error at t = 2
+                 0.100   0.100   2.355e-03
+                 0.050   0.050   5.892e-04
+                 0.025   0.025   1.474e-04

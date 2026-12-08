@@ -1,0 +1,12 @@
+ hx     terms   max relative error of the SOE kernel on [1e-4, 1]
+ 1.00     60    1.46e-04
+ 0.70     85    2.13e-06
+ 0.50    119    7.66e-09
+ 0.35    169    1.02e-10
+fast L1 with SOE, hx = 0.5, delta = 1/N
+     N    direct L1: error   time (s)    fast L1: error   time (s)    |direct - fast|
+  (114 exponentials for N = 1000)
+   1000      2.436e-03      0.002       2.436e-03       0.002       2.2e-08
+   4000      6.013e-04      0.009       6.013e-04       0.009       2.3e-08
+  16000      1.493e-04      0.137       1.493e-04       0.036       1.0e-07
+  32000      7.450e-05      0.572       7.450e-05       0.073       1.6e-07

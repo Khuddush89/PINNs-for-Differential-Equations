@@ -1,0 +1,9 @@
+data: 350 solves at 256 points in 7.6 s; FNO 31785 parameters,
+trained in 26.4 s, final training loss 6.659e-03
+test (50 samples)                          median rel. L2 error
+FNO, 64 points (training resolution)       9.039e-03
+FNO, 128 points (zero-shot)                7.937e-03
+identity map u(T) = u(0), 64 points        9.007e-01
+spectral solver on 64 points               2.493e-03
+FNO, rougher inputs (length scale 0.08)    1.924e-02
+time for 50 test cases: FNO 0.003 s, solver 64 points 0.339 s, solver 256 points 0.860 s

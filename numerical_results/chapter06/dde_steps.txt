@@ -1,0 +1,12 @@
+y on [0,1]:  1 - t
+y on [1,2]:  t**2/2 - 2*t + 3/2
+y on [2,3]:  -t**3/6 + 3*t**2/2 - 4*t + 17/6
+y on [3,4]:  t**4/24 - 2*t**3/3 + 15*t**2/4 - 17*t/2 + 149/24
+y on [4,5]:  -t**5/120 + 5*t**4/24 - 2*t**3 + 109*t**2/12 - 115*t/6 + 1769/120
+jump of the (k+1)th derivative at t = k, k = 0..4: [-1, 1, -1, 1, -1]
+RK4 + Hermite:   h      max error
+              0.100    1.389e-07
+              0.050    8.681e-09
+              0.025    5.425e-10
+single PINN on [0, 5]:    final loss 2.202e-06, max error 2.399e-04
+method-of-steps PINN:     10598 evaluations,  max error 6.826e-05

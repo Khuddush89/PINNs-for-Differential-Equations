@@ -1,0 +1,6 @@
+iteration     1: mean squared error = 5.1689e-01
+iteration    10: mean squared error = 1.7654e-01
+iteration   100: mean squared error = 8.4821e-02
+iteration  1000: mean squared error = 1.4527e-04
+iteration  5000: mean squared error = 9.6319e-06
+max |N(x) - sin(pi x)| on 1001 test points = 5.2166e-03

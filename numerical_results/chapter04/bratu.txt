@@ -1,0 +1,6 @@
+branch 1: theta = 1.51716460, u(1/2) = 0.14053921, u'(0) = 0.54935273
+branch 2: theta = 10.93870277, u(1/2) = 4.09146725, u'(0) = 10.84689902
+PINN, default   : loss 2.374e-07, u(1/2) = 0.140532, branch 1, error 7.005e-06
+PINN, pre-fitted: loss 1.402e-03, u(1/2) = 0.138150, branch 1, error 2.921e-02
+shooting, slope  0.5: u'(0) = 0.54935273, 4 secant steps, branch 1, error 1.752e-12
+shooting, slope 10.0: u'(0) = 10.84689908, 5 secant steps, branch 2, error 1.868e-08

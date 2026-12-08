@@ -1,0 +1,5 @@
+max error after 6000 Adam iterations (layer width ~ 1/a = 0.025)
+   N    uniform     RAD      RAD points with |x - 0.5| < 0.1
+   24  7.997e-01  1.457e-01        0.38
+   32  2.207e-02  2.364e-01        0.34
+   48  7.204e-03  1.158e-01        0.48

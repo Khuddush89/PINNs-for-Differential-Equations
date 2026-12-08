@@ -1,0 +1,5 @@
+f = 1.070271,  grad = [ 0.214788 -0.334512]
+grad_fn chain: MulBackward0 <- AddBackward0
+Jacobian =
+ [[0. 0. 2.]
+ [2. 0. 1.]]

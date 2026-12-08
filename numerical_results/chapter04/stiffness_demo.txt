@@ -1,0 +1,12 @@
+eigenvalues of A: [-1.e+03 -1.e+00], stiffness ratio 1000
+method            steps    h          error at t = 1
+explicit Euler      526   0.001901   3.500e-04
+explicit Euler      476   0.002101   7.257e+19
+RK4                 371   0.002695   1.618e-13
+RK4                 345   0.002899   2.427e+25
+implicit Euler       10   0.100000   1.766e-02
+implicit Euler      100   0.010000   1.832e-03
+RK45 (rtol 1e-6):  326 steps,  2222 evaluations of f, error 1.016e-07
+Radau (rtol 1e-6):   61 steps,   441 evaluations of f, error 4.939e-10
+explicit Euler with h = 1/420 > 2/1000, first steps of u_1 - u_2:
+  2  -2.76  3.81  -5.27  7.27  -10  13.9  -19.2

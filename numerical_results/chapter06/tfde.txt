@@ -1,0 +1,7 @@
+FD (L1 + central, h = 1/128): maximum error over the grid
+    N   uniform     graded (r = 3)   time (graded, s)
+   16   1.006e-01   3.889e-02        0.09
+   32   1.071e-01   1.850e-02        0.13
+   64   1.065e-01   8.042e-03        0.25
+  128   9.885e-02   3.220e-03        0.47
+Gauss-Jacobi PINN: final loss 4.807e-06, 3079 evaluations, max error 3.310e-03, 113 s

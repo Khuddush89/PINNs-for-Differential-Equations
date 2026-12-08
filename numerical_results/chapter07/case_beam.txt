@@ -1,0 +1,3 @@
+maximum deflection 5/(384 EI) = 0.006510
+(a) closed-form least squares: EI = 1.9953, rel. error 2.36e-03, approx. s.e. 0.0086
+(b) PINN: EI = 1.9953, rel. error 2.35e-03, 30.2 s

@@ -1,0 +1,5 @@
+trial factor     points    final loss    max error   error for t >= 0.01
+t                uniform   1.116e+01     1.957e+00   1.957e+00
+t                graded    1.048e+00     2.940e-01   2.940e-01
+1-exp(-1000t)    uniform   5.518e-06     9.428e-04   9.283e-04
+1-exp(-1000t)    graded    8.455e-03     7.828e-03   7.828e-03

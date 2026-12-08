@@ -1,0 +1,8 @@
+seed   Poisson (hard BC): loss, max error     a = 4: loss, max error
+  0         3.809e-07   3.261e-06            7.368e-06   2.324e-03
+  1         3.953e-07   2.681e-06            3.133e-06   9.592e-04
+  2         3.270e-07   2.039e-06            2.239e-06   8.994e-04
+  3         3.182e-07   2.881e-06            3.883e-06   1.363e-03
+  4         8.615e-07   4.569e-06            5.080e-06   1.483e-03
+Poisson : smallest 2.039e-06, median 2.881e-06, largest 4.569e-06, ratio 2.2
+a = 4   : smallest 8.994e-04, median 1.363e-03, largest 2.324e-03, ratio 2.6

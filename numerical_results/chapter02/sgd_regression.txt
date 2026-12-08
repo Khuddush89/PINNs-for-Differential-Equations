@@ -1,0 +1,4 @@
+least-squares solution w* = 2.028571
+epoch 1: w = 1.188500,  loss = 1.653109
+epoch 2: w = 1.685293,  loss = 0.281389
+epoch 3: w = 1.892952,  loss = 0.049344

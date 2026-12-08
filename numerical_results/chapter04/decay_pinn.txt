@@ -1,0 +1,10 @@
+   k    variant    final loss    max error
+    1    soft      7.246e-08     3.383e-05
+    1    hard      9.126e-11     1.082e-06
+    1    hard/k    9.126e-11     1.082e-06
+   10    soft      7.148e-08     1.975e-05
+   10    hard      1.469e-08     9.025e-06
+   10    hard/k    1.017e-07     2.093e-04
+   50    soft      5.427e-02     9.154e-03
+   50    hard      1.339e-06     6.990e-04
+   50    hard/k    3.844e-07     2.837e-03

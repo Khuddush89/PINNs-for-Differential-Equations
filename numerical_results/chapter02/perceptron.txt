@@ -1,0 +1,7 @@
+epoch 1: w = [1. 1.], b =  1.0, mistakes = 1
+epoch 2: w = [2. 1.], b =  0.0, mistakes = 3
+epoch 3: w = [2. 1.], b = -1.0, mistakes = 3
+epoch 4: w = [2. 2.], b = -1.0, mistakes = 2
+epoch 5: w = [2. 1.], b = -2.0, mistakes = 1
+epoch 6: w = [2. 1.], b = -2.0, mistakes = 0
+outputs: [0.0, 0.0, 0.0, 1.0]

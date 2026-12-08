@@ -1,0 +1,7 @@
+variant              final loss   max error   max error for |x - 1/2| < 0.1
+one network          7.296e-05    2.615e-01   2.615e-01
+two networks         5.512e-06    1.021e-04   1.021e-04
+FD (flux form):  h      max error
+                1/16    2.498e-04
+                1/32    6.202e-05
+                1/64    1.551e-05

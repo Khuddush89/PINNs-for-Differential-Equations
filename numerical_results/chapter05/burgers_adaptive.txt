@@ -1,0 +1,8 @@
+round 1: largest candidate residual 1.667e+00, median x of added points +0.044
+round 2: largest candidate residual 4.030e+00, median x of added points -0.073
+round 3: largest candidate residual 2.372e+00, median x of added points -0.005
+round 4: largest candidate residual 9.465e-01, median x of added points -0.277
+round 5: largest candidate residual 3.128e+00, median x of added points +0.073
+round 6: largest candidate residual 1.852e+00, median x of added points -0.006
+3584 points, final loss 1.874e-04, 5213 loss evaluations
+rel. L2 error 7.552e-03, max error 5.747e-02, max error at t = 1: 5.727e-02

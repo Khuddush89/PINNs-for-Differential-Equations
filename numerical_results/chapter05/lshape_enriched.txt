@@ -1,0 +1,2 @@
+enriched PINN: c = 0.999583, final loss 1.811e-08, max error 2.077e-04,
+               max error for r > 0.25: 2.077e-04

@@ -1,0 +1,6 @@
+PINN: Rayleigh quotient at training points 19.739087, at 65536 test points 19.739339
+      exact 2 pi^2 = 19.739209, relative errors 6.19e-06, 6.62e-06
+      max |u/u(1/2,1/2) - sin(pi x) sin(pi y)| = 1.785e-03
+five-point, h = 1/16 : 19.675873, relative error 3.21e-03
+five-point, h = 1/32 : 19.723360, relative error 8.03e-04
+five-point, h = 1/64 : 19.735246, relative error 2.01e-04
