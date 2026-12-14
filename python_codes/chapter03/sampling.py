@@ -1,5 +1,5 @@
-# Program 3.7: collocation point sets in [0,1]^2 -- uniform grid, uniform
-# random, Latin hypercube and scrambled Sobol -- and the error of the
+# Program 3.7: collocation point sets in [0,1]^2: uniform grid, uniform
+# random, Latin hypercube and scrambled Sobol, and the error of the
 # Monte Carlo estimate of a residual-type integral
 import numpy as np
 from scipy.stats import qmc

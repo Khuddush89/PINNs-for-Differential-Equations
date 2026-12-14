@@ -1,4 +1,4 @@
-# Program 2.19: training and validation error for noisy data -- overfitting,
+# Program 2.19: training and validation error for noisy data: overfitting,
 # and the effect of an L2 penalty on the weights (regularisation)
 import math, torch
 torch.set_default_dtype(torch.float64); torch.set_num_threads(1)

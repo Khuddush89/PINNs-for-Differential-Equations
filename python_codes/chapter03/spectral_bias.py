@@ -1,4 +1,4 @@
-# Program 3.16: spectral bias -- the same PINN and training budget for
+# Program 3.16: spectral bias: the same PINN and training budget for
 # solutions sin(k pi x) of increasing frequency k (128 collocation points)
 from poisson1d import train_poisson, errors, Sine
 

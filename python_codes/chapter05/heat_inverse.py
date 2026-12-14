@@ -2,7 +2,7 @@
 # in u_t = kappa u_xx on [0,1] x [0,1] is unknown (true value 0.2); the
 # solution is u = e^{-kappa pi^2 t} sin(pi x) + 0.5 e^{-4 kappa pi^2 t} sin(2 pi x).
 # Data: 60 point values (Sobol points), exact or with 1% noise.  The PINN
-# uses only the PDE and the data -- no initial or boundary conditions.  A
+# uses only the PDE and the data, with no initial or boundary conditions.  A
 # classical alternative (which needs the initial and boundary data) fits
 # kappa by minimising the data misfit of a Crank-Nicolson solution.
 import math, numpy as np, torch

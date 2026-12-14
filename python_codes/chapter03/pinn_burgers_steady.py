@@ -1,4 +1,4 @@
-# Program 3.20: a nonlinear prototype -- the steady viscous Burgers equation
+# Program 3.20: a nonlinear prototype: the steady viscous Burgers equation
 #     -nu u'' + u u' = 0  on (-1, 1),   u(-1) = c,  u(1) = -c,
 # with c = tanh(1/(2 nu)); the exact solution u = -tanh(x/(2 nu)) has an
 # interior layer of width O(nu) at x = 0.  The program also reports where

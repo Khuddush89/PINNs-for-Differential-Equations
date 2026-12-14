@@ -1,4 +1,4 @@
-# Program 3.15: number of collocation points -- training loss versus the
+# Program 3.15: number of collocation points: training loss versus the
 # residual and the error away from the collocation points
 from poisson1d import train_poisson, errors, test_residual
 

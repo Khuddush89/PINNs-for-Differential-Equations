@@ -36,7 +36,7 @@ by **Mahammad Khuddush**
 
 Every program printed in the book is here as a complete, runnable Python file, together with
 the output that the book prints below it. Run a program, compare your output with the
-recorded one, then change the network, the sampling or the equation and see what happens.
+recorded one, then change the network, the sampling or the equation and observe the effect.
 
 | | |
 |---|---|
