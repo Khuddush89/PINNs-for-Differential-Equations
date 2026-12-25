@@ -95,5 +95,7 @@ for depth in (1, 2):
     opt = torch.optim.Adam(model.parameters(), lr=0.01)
     for k in range(2000):
         L = torch.mean((model(xx) - yy)**2); opt.zero_grad(); L.backward(); opt.step()
-    print(f"C8  {depth} hidden layer(s) of width 20, 2000 Adam steps: MSE = {L.item():.3e}")
+    with torch.no_grad():
+        final_mse = torch.mean((model(xx) - yy)**2).item()
+    print(f"C8  {depth} hidden layer(s) of width 20, 2000 Adam steps: MSE = {final_mse:.3e}")
 print(f"C10 smallest L with 4^-L < 1e-6: {math.ceil(6/math.log10(4))}")

@@ -4,8 +4,8 @@
 # the numbers quoted in the text.  The training runs take from a few
 # seconds to about four minutes each on one core (single-threaded torch,
 # float64); the programs are independent, so set JOBS=8 to run eight at a
-# time.  Timings printed by the programs vary from run to run; all other
-# numbers are reproducible with the fixed seeds.
+# time. Timings and trained numerical values can vary across environments
+# even with fixed seeds; compare errors, settings and method rankings.
 set -euo pipefail
 cd "$(dirname "$0")"
 OUT=../../numerical_results/chapter07

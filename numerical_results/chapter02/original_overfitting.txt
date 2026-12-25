@@ -1,0 +1,11 @@
+mean squared noise in the training data = 0.0184
+penalty lambda = 0:
+  iteration  1000: training MSE 0.0066, validation MSE 0.0098
+  iteration  5000: training MSE 0.0000, validation MSE 0.0181
+  iteration 20000: training MSE 0.0000, validation MSE 0.0180
+  smallest validation MSE 0.0086 at iteration 600
+penalty lambda = 0.001:
+  iteration  1000: training MSE 0.0108, validation MSE 0.0107
+  iteration  5000: training MSE 0.0094, validation MSE 0.0092
+  iteration 20000: training MSE 0.0093, validation MSE 0.0093
+  smallest validation MSE 0.0084 at iteration 4400

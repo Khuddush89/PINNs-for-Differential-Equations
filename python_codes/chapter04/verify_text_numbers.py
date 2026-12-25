@@ -11,7 +11,8 @@ TEX = ""
 for f in sorted(glob.glob("../../chapters/ch04/*.tex")) + ["../../solutions_manual/solutions_ch04.tex"]:
     TEX += "\n".join(l.split("%")[0] if not l.lstrip().startswith("\\program") else ""
                      for l in open(f).read().split("\n"))
-OUT = " ".join(open(f).read() for f in glob.glob("../../numerical_results/chapter04/*.txt"))
+OUT = " ".join(open(f).read() for f in glob.glob("../../numerical_results/chapter04/*.txt")
+               if not f.endswith("verify_text_numbers.txt"))
 
 # ---- independently recomputed values (hand computations in the text)
 pi = math.pi
@@ -68,7 +69,7 @@ V.extend([f"{0.05*k2:.4f}", f"{0.1*k3:.5f}", f"{k3:.4f}", f"{k4:.5f}", f"{S:.5f}
 add(math.sinh(1), -(pi + 1)*math.sinh(1), -pi*math.sinh(1), 1 + pi)
 add(math.sqrt(3), 2*pi/math.sqrt(3))
 # exercises and solutions
-add(12.305782/(2*pi**2), 1/101, 2.785294/50, (1 - 50)/(1 + 50), 4/81, 5/81, 2 - 2*math.log(2))
+add(12.305782/(2*pi**2), 1/101, -r4/50, math.floor(-r4*1e6/50)/1e6, (1 - 50)/(1 + 50), 4/81, 5/81, 2 - 2*math.log(2))
 V.extend(["0.0025", "0.000025"])
 # ---- extract and check
 pat = re.compile(r"(-?\d+\.\d+)\\times\s*10\^\{(-?\d+)\}|(-?\d+\.\d{3,})")

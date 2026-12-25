@@ -31,6 +31,6 @@ C5  Nesterov   eta=0.04 beta=0.5: f after 50 steps = 8.675e-05
 C6  Adam on Rosenbrock, k=1000: x = (0.0674, 0.0040), f = 8.698e-01
 C6  Adam on Rosenbrock, k=5000: x = (1.0000, 1.0000), f = 1.678e-17
 C7  eta = 0.111111, beta = 0.444444, rate = 0.666667
-C8  1 hidden layer(s) of width 20, 2000 Adam steps: MSE = 4.090e-06
-C8  2 hidden layer(s) of width 20, 2000 Adam steps: MSE = 7.200e-06
+C8  1 hidden layer(s) of width 20, 2000 Adam steps: MSE = 4.095e-06
+C8  2 hidden layer(s) of width 20, 2000 Adam steps: MSE = 5.511e-05
 C10 smallest L with 4^-L < 1e-6: 10

@@ -129,7 +129,7 @@ if rows:
         a2.loglog(n, [r[3] for r in R], LS[i], marker="os^"[i], ms=3, mfc="white", label=name)
     a1.set_xlabel("collocation points"); a1.set_ylabel("test residual"); a1.legend()
     a2.set_xlabel("collocation points"); a2.set_ylabel("max error")
-    a1.set_title("(a)", fontsize=9); a2.set_title("(b)", fontsize=9); save(fig, "fig5_09_sampling")
+    a1.set_title("(a)", fontsize=9); a2.set_title("(b)", fontsize=9); save(fig, "fig5_10_sampling")
 L = txt("poisson_highdim")
 if L:
     P = [l.split() for l in L[1:5]]; F = [l.split() for l in L[6:9]]
@@ -138,5 +138,5 @@ if L:
     ax.semilogy([int(r[0]) for r in F], [float(r[2]) for r in F], "--s", ms=3, mfc="white",
                 label="finite differences")
     ax.set_xlabel("dimension $d$"); ax.set_ylabel("max error"); ax.set_xticks([2, 3, 4, 8, 16]); ax.legend()
-    save(fig, "fig5_10_highdim")
+    save(fig, "fig5_09_highdim")
 print("figures written to", OUT)

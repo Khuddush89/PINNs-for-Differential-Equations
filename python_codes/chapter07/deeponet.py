@@ -24,6 +24,7 @@ opt = torch.optim.Adam(P, lr=1e-3)
 with Timer() as tm:
     for it in range(5000):
         opt.zero_grad(); L = torch.mean((model(U, Y) - S)**2); L.backward(); opt.step()
+with torch.no_grad(): L = torch.mean((model(U, Y) - S)**2)
 print(f"training: {sum(p.numel() for p in P)} parameters, final mse {L.item():.3e}, {tm.s:.1f} s")
 print("test set            DeepONet rel. L2 error   trapezoid (51 sensors)   DeepONet time   trapezoid time")
 out = {}

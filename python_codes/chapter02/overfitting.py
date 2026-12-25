@@ -23,7 +23,8 @@ def train(lam, iters=20000, log_every=100):
         opt.zero_grad(); (L + lam*penalty).backward(); opt.step()
         if k % log_every == 0:
             with torch.no_grad():
-                hist.append((k, L.item(), torch.mean((model(xva) - yva)**2).item()))
+                tr = torch.mean((model(xtr) - ytr)**2).item()
+                hist.append((k, tr, torch.mean((model(xva) - yva)**2).item()))
     return model, hist
 
 if __name__ == "__main__":

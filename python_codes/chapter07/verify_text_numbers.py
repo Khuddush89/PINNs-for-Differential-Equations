@@ -16,6 +16,14 @@ OUT = " ".join(open(f).read() for f in glob.glob("../../numerical_results/chapte
 
 pi = math.pi; e = math.exp
 V = []
+# Follow the rows of the additional exercise record in the printed order.
+with open("../../projects/ex7_39.txt") as stream:
+    project = stream.read().splitlines()
+measurements = [row.split()[-3:] for row in project[:2]]
+measurements.extend(row.split()[2:5] for row in project if row.startswith("PINN "))
+if len(measurements) != 5:
+    raise ValueError("Incomplete data for Exercise 7.39.")
+V.extend(f"{float(x):.5f}" for row in measurements for x in row)
 def add(*vals, nd=6):
     for v in vals: V.append(f"{v:.{nd}f}")
 def sci(*vals, nd=3):

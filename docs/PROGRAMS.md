@@ -1,6 +1,8 @@
 # 📜 Programs in the book
 
-Every listing in the book is a complete program in `python_codes/`. Its printed output is stored in `numerical_results/` under the same name (with `.txt`).
+This catalogue follows the current manuscript numbering. Some Python source comment headings retain earlier numbers or placeholder labels. Identify a program by its filename and its entry in this catalogue.
+
+All 144 numbered listings are supplied in `python_codes/`. Programs 3.11 and 6.8 are supporting libraries without separate stdout records. Other libraries may include executable demonstrations. The 142 corresponding output files are stored in `numerical_results/` under the source basename (with `.txt`).
 
 | Program | File | Description |
 |:-:|---|---|
@@ -115,7 +117,7 @@ Every listing in the book is a complete program in `python_codes/`. Its printed 
 | 6.4 | [`chapter06/fode_riccati.py`](../python_codes/chapter06/fode_riccati.py) | Three solvers for the fractional Riccati equation |
 | 6.5 | [`chapter06/fode_inverse.py`](../python_codes/chapter06/fode_inverse.py) | Identifying the order of a fractional relaxation process from samples |
 | 6.6 | [`chapter06/tfde.py`](../python_codes/chapter06/tfde.py) | The time-fractional diffusion equation: L1 finite differences on uniform and graded meshes and a Gauss–Jacobi PINN |
-| 6.7 | [`chapter06/sfde.py`](../python_codes/chapter06/sfde.py) | A space-fractional boundary value problem: shifted Gr\"unwald finite differences, a grid fPINN and a mesh-free Gauss–Jacobi PINN |
+| 6.7 | [`chapter06/sfde.py`](../python_codes/chapter06/sfde.py) | A space-fractional boundary value problem: shifted Grünwald finite differences, a grid fPINN and a mesh-free Gauss–Jacobi PINN |
 | 6.8 | [`chapter06/dde_lib.py`](../python_codes/chapter06/dde_lib.py) | The method of steps with RK4 and cubic Hermite interpolation |
 | 6.9 | [`chapter06/dde_steps.py`](../python_codes/chapter06/dde_steps.py) | Solving a delay equation by the method of steps |
 | 6.10 | [`chapter06/dde_hutchinson.py`](../python_codes/chapter06/dde_hutchinson.py) | Hutchinson's equation on $0\le t\le15$: RK4, a single PINN and a method-of-steps PINN |

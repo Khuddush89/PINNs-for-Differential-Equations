@@ -1,0 +1,32 @@
+Chapter 5 comparisons from archived data; no PINN training.
+Classical values use the schemes' closed-form nodal amplification.
+
+Advection: beta=30, t=1; relative spatial L2 error on 100 shared periodic nodes.
+Classical grid: nx=200, nt=1194, Courant=0.7997735834.
+  PINN soft          1.003e+00
+  PINN hard          9.767e-01
+  PINN marching      2.585e-03
+  upwind             9.004e-02
+  Lax-Wendroff       1.778e-03
+
+Wave: maximum absolute error on the same space-time grid for both methods.
+  T=1, shared grid 51 x 101; leapfrog nx=50, nt=100, r=0.5
+    PINN space-time maximum       3.642e-03
+    leapfrog space-time maximum   4.462e-03
+    PINN terminal spatial maximum 2.437e-03
+    leapfrog terminal maximum     2.739e-05
+  T=4, shared grid 101 x 101; leapfrog nx=200, nt=1600, r=0.5
+    PINN space-time maximum       1.184e+00
+    leapfrog space-time maximum   1.276e-03
+    PINN terminal spatial maximum 1.047e+00
+    leapfrog terminal maximum     1.713e-06
+    marching space-time maximum   6.853e-03 (archived stdout)
+  Marching uses the same 101 spatial nodes and 101 times on [0,4].
+  Only its rounded window maxima were saved; no pointwise marching array is available.
+
+NLS: printed terminal complex spatial maximum errors at t=2.
+  PINN                            1.039e-03
+  split-step, n=256, dt=0.01       1.576e-05
+  terminal error ratio            65.926
+  These maxima use each method's own spatial grid within [-5,7].
+  Equal rounded global/terminal PINN maxima do not locate the unrounded peak.

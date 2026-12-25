@@ -1,0 +1,4 @@
+RK4 refinement gap 1.6666212854232754e-10
+seed 0 maximum 0.000811130700865248 first crossing none
+seed 1 maximum 0.001317467383957771 first crossing none
+seed 2 maximum 0.0005649431154611806 first crossing none

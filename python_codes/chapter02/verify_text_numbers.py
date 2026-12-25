@@ -11,7 +11,8 @@ TEX = ""
 for f in sorted(glob.glob("../../chapters/ch02/*.tex")) + ["../../solutions_manual/solutions_ch02.tex"]:
     TEX += "\n".join(l.split("%")[0] if not l.lstrip().startswith("\\program") else ""
                      for l in open(f).read().split("\n"))
-OUT = " ".join(open(f).read() for f in glob.glob("../../numerical_results/chapter02/*.txt"))
+OUT = " ".join(open(f).read() for f in glob.glob("../../numerical_results/chapter02/*.txt")
+               if not f.endswith("verify_text_numbers.txt"))
 
 # ---- independently recomputed values (hand computations in the text)
 sig = lambda z: 1/(1 + math.exp(-z)); th = math.tanh

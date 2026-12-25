@@ -1,10 +1,11 @@
 """Machine check of the numbers quoted in the Chapter 6 text.
 Every decimal number with three or more decimals (and every number
 written as m x 10^k) in chapters/ch06/*.tex and the Chapter 6 solutions
-must occur either in a program output (numerical_results/chapter06/*.txt)
-or in the list of values recomputed independently below.
+must occur either in a program output (numerical_results/chapter06/*.txt),
+in the explicitly checked Exercise 6.22 and 6.31 project records, or in the
+list of values recomputed independently below.
 Run:  python3 verify_text_numbers.py   (exit code 1 if any check fails)"""
-import glob, math, re, sys
+import glob, json, math, re, sys
 import numpy as np
 
 TEX = ""
@@ -16,6 +17,46 @@ OUT = " ".join(open(f).read() for f in glob.glob("../../numerical_results/chapte
 
 pi = math.pi; e = math.exp
 V = []
+# Use measured project results at the precision printed in the manual.
+with open("../../projects/ex6_22.txt") as stream:
+    mixed_lines = stream.read().splitlines()
+mixed_settings = [json.loads(row[len("SETTINGS "):]) for row in mixed_lines
+                  if row.startswith("SETTINGS ")]
+mixed_results = [json.loads(row[len("RESULT "):]) for row in mixed_lines
+                 if row.startswith("RESULT ")]
+if len(mixed_settings) != 1:
+    raise ValueError("Missing or duplicate settings for Exercise 6.22.")
+mixed_expected = {
+    "seeds": [0, 1, 2], "dtype": "float64", "cpu_threads": 1,
+    "network_layers": [1, 32, 32, 1], "activation": "tanh",
+    "collocation_points": 128, "test_points": 2001,
+    "adam_steps": 2000, "adam_learning_rate": 0.001,
+    "lbfgs_max_iter": 600, "lbfgs_max_eval": 900,
+    "lbfgs_history_size": 100, "lbfgs_learning_rate": 1.0,
+    "lbfgs_tolerance_grad": 1e-10, "lbfgs_tolerance_change": 1e-14,
+    "lbfgs_line_search": "strong_wolfe", "interior_supervised_data": False,
+}
+if any(mixed_settings[0].get(key) != value
+       for key, value in mixed_expected.items()):
+    raise ValueError("Recheck the documented Exercise 6.22 settings.")
+if [row.get("seed") for row in mixed_results] != [0, 1, 2]:
+    raise ValueError("Exercise 6.22 must retain all three measured seed records.")
+for row in mixed_results:
+    for key in ("max_error", "relative_l2", "rms_residual", "training_mse",
+                "endpoint_error"):
+        value = row[key]
+        if not math.isfinite(value) or value < 0:
+            raise ValueError(f"Invalid Exercise 6.22 diagnostic: {key}={value}")
+        V.append(f"{value:.3e}")
+    if row["endpoint_error"] > 1e-12:
+        raise ValueError("Recheck the hard endpoint values in Exercise 6.22.")
+print("Exercise 6.22: 3 measured seed records loaded")
+with open("../../projects/ex6_31.txt") as stream:
+    records = stream.read().splitlines()
+if len(records) != 4 or not all(r.endswith("crossing none") for r in records[1:]):
+    raise ValueError("Recheck the first crossings for Exercise 6.31.")
+V.append(f"{float(records[0].split()[-1]):.3e}")
+V.extend(f"{float(row.split()[3]):.3e}" for row in records[1:])
 def add(*vals, nd=6):
     for v in vals: V.append(f"{v:.{nd}f}")
 def sci(*vals, nd=3):

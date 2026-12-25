@@ -4,7 +4,8 @@ written as m x 10^k) in chapters/ch05/*.tex and the Chapter 5 solutions
 must occur either in a program output (numerical_results/chapter05/*.txt)
 or in the list of values recomputed independently below.
 Run:  python3 verify_text_numbers.py   (exit code 1 if any check fails)"""
-import glob, math, re, sys
+import glob, math, re, sys, subprocess
+from pathlib import Path
 import numpy as np
 
 TEX = ""
@@ -13,6 +14,21 @@ for f in sorted(glob.glob("../../chapters/ch05/*.tex")) + ["../../solutions_manu
                      for l in open(f).read().split("\n"))
 OUT = " ".join(open(f).read() for f in glob.glob("../../numerical_results/chapter05/*.txt")
                if not f.endswith("verify_text_numbers.txt"))
+
+# Recompute the common-grid comparisons from the archived data.
+project_root = Path(__file__).resolve().parents[2]
+metric_script = project_root / "projects" / "compare_chapter05_metrics.py"
+metric_record = project_root / "projects" / "compare_chapter05_metrics.txt"
+# The standalone repository keeps these two files in scripts/ and docs/.
+if not metric_script.exists():
+    metric_script = project_root / "scripts" / "compare_chapter05_metrics.py"
+    metric_record = project_root / "docs" / "chapter05_metric_comparisons.txt"
+metric_result = subprocess.run([sys.executable, str(metric_script)],
+                               check=True, capture_output=True, text=True)
+if metric_result.stdout != metric_record.read_text():
+    raise RuntimeError("Chapter 5 metric comparison record differs from recomputation")
+OUT += " " + metric_result.stdout
+print("Chapter 5 common-grid comparisons recomputed; archived record matched")
 
 pi = math.pi; e = math.exp
 V = []

@@ -1,7 +1,7 @@
 """Recompute the numbers quoted in the prose and tables of Chapter 1
 and check that each formatted value occurs in the LaTeX source.
 Run:  python3 verify_text_numbers.py   (exit code 1 if any check fails)"""
-import glob, sys
+import glob, re, sys
 import numpy as np
 from math import e, exp, sinh, sqrt, log, log2, cos, sin, pi
 from one_step_methods import euler_step, heun_step, rk4_step, solve
@@ -59,6 +59,34 @@ xk = 2.0
 for k in range(3):
     xk = xk - (xk**3 - 2*xk - 5)/(3*xk**2 - 2)
 check("Newton x2", "2.094568121"); check("Newton x3", f"{xk:.9f}")
+# Exercise 1.27: verify the objective decrease in its own question/answer.
+# A chapter-wide token match would not detect a wrong initial value here.
+exercise_source = open("../../chapters/ch01/sec09_summary_exercises.tex").read()
+question_27 = re.findall(r"\\begin\{exercise\}(.*?)\\end\{exercise\}",
+                         exercise_source, re.S)[26]
+manual_source = open("../../solutions_manual/solutions_ch01.tex").read()
+answer_27 = re.search(r"\\sol\{27\}(.*?)(?=\\sol\{|\Z)",
+                      manual_source, re.S).group(1)
+start_27 = np.array([4.0, 1.0]); hessian_27 = np.diag([2.0, 8.0])
+gradient_27 = hessian_27 @ start_27
+step_27 = (gradient_27 @ gradient_27) / (gradient_27 @ hessian_27 @ gradient_27)
+end_27 = start_27 - step_27 * gradient_27
+initial_27 = start_27[0]**2 + 4*start_27[1]**2
+parts_27 = (end_27[0]**2, 4*end_27[1]**2)
+final_27 = sum(parts_27)
+hint_27 = re.search(r"\$f\$:\s*\$([\d.]+)\\to\s*([\d.]+)\$", question_27)
+manual_27 = re.search(r"falls from\s*\$([\d.]+)\$\s*to\s*"
+                      r"\$([\d.]+)\s*\+\s*([\d.]+)\s*=\s*([\d.]+)\$", answer_27)
+for label, match, expected in (
+        ("Exercise 1.27 question objective", hint_27, (initial_27, final_27)),
+        ("Exercise 1.27 manual objective", manual_27,
+         (initial_27, *parts_27, final_27))):
+    observed = tuple(map(float, match.groups())) if match else ()
+    ok = len(observed) == len(expected) and np.allclose(observed, expected,
+                                                      rtol=0, atol=1e-12)
+    fails += not ok
+    print(f"{'ok ' if ok else 'MISSING'}  {label:38s} {observed}; expected {expected}")
+
 # error analysis
 yE = solve(euler_step, f, 0.0, 1.0, 0.1, 10)[1][-1]; yE2 = solve(euler_step, f, 0.0, 1.0, 0.05, 20)[1][-1]
 check("Euler y10", f"{yE:.8f}"); check("Euler bound", f"{0.1*e*(e-1):.4f}")

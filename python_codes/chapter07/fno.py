@@ -1,7 +1,7 @@
 # Program 7.15: a Fourier neural operator for the viscous Burgers equation
 #   u_t + (u^2/2)_x = nu u_xx on [0, 1) (periodic), nu = 0.02, map u(., 0) -> u(., 0.5).
 # Data: periodic Gaussian random fields (length scale 0.15, scaled by 0.5) solved by
-# a dealiased Fourier pseudo-spectral method with integrating-factor RK4 on 256
+# a product-filtered Fourier pseudo-spectral method with integrating-factor RK4 on 256
 # points (dt = 2e-4), subsampled to 64 points.  300 training and 50 test pairs.
 # FNO: lift (u0, x) -> 24 channels, 4 Fourier layers (12 modes, 1x1 bypass, GELU),
 # projection 24 -> 64 -> 1; Adam (lr 1e-3, halved every 100 epochs), 300 epochs,
@@ -28,7 +28,7 @@ U0, UT, tgen = make(350, 0.15, 0)
 class SpectralConv(torch.nn.Module):
     def __init__(s, w, m):
         super().__init__(); s.m = m
-        s.W = torch.nn.Parameter(torch.randn(w, w, m, dtype=torch.cfloat if False else torch.complex128)/(w*w))
+        s.W = torch.nn.Parameter(torch.randn(w, w, m, dtype=torch.complex128)/(w*w))
     def forward(s, v):
         V = torch.fft.rfft(v); out = torch.zeros_like(V)
         out[..., :s.m] = torch.einsum("bim,iom->bom", V[..., :s.m], s.W)
@@ -54,6 +54,7 @@ with Timer() as tm:
         for b in rng.permutation(300).reshape(-1, 20):
             opt.zero_grad(); L = relerr(model(A[b]), Bt[b]).mean(); L.backward(); opt.step()
         sched.step()
+with torch.no_grad(): L = relerr(model(A[:300]), Bt[:300]).mean()
 print(f"data: 350 solves at 256 points in {tgen:.1f} s; FNO {sum(p.numel() for p in model.parameters())}"
       f" parameters,\ntrained in {tm.s:.1f} s, final training loss {L.item():.3e}")
 print("test (50 samples)                          median rel. L2 error")

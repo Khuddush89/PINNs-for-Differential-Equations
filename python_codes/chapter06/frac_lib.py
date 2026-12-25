@@ -2,9 +2,17 @@
 # function, L1 and Grunwald-Letnikov weights, Gauss-Jacobi rules, the
 # fractional Adams predictor-corrector, and small networks trained by
 # Adam followed by L-BFGS.  Imported by the other Chapter 6 programs.
-import math, warnings, numpy as np, torch, mpmath
+import math, warnings, numpy as np, mpmath
 from scipy.special import erfcx, roots_jacobi
-torch.set_default_dtype(torch.float64); torch.set_num_threads(1)
+try:
+    import torch
+except ModuleNotFoundError as exc:
+    if exc.name != "torch":
+        raise
+    torch = None  # Special functions and numerical checks need no network.
+else:
+    torch.set_default_dtype(torch.float64)
+    torch.set_num_threads(1)
 
 def ml(alpha, z, beta=1.0):
     """Evaluate E_{alpha,beta} for the real arguments used in this chapter."""
@@ -74,8 +82,13 @@ def adams_pc(alpha, f, y0, T, N):
         F[n+1] = f(t[n+1], y[n+1])
     return t, y
 
+def require_torch():
+    if torch is None:
+        raise ImportError("Install PyTorch to use the neural network routines.")
+
 def mlp(n_in=1, n_out=1, width=20, depth=3, seed=0):
     """Fully connected tanh network n_in -> width x depth -> n_out."""
+    require_torch()
     torch.manual_seed(seed)
     layers, d = [], n_in
     for _ in range(depth):
@@ -85,6 +98,7 @@ def mlp(n_in=1, n_out=1, width=20, depth=3, seed=0):
 
 def train(params, loss_fn, adam=2000, lr=1e-3, lbfgs=1000):
     """Adam then L-BFGS; returns the loss history (one entry per evaluation)."""
+    require_torch()
     params, hist = list(params), []
     opt = torch.optim.Adam(params, lr=lr)
     for _ in range(adam):
@@ -100,6 +114,7 @@ def train(params, loss_fn, adam=2000, lr=1e-3, lbfgs=1000):
 
 def d(u, t):
     """Derivative of the column u with respect to the column t."""
+    require_torch()
     return torch.autograd.grad(u.sum(), t, create_graph=True)[0]
 
 if __name__ == "__main__":

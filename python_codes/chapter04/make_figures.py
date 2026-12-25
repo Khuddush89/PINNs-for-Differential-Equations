@@ -193,7 +193,7 @@ for i in range(2):
     a2.semilogy(D["t"], np.abs(D["x"][:, i] - D["ex"][:, i]) + 1e-16, LS[i], label=f"error in $x_{i + 1}$")
 a2.semilogy(D["t"], np.abs(D["E"] - 1) + 1e-16, LS[2], label="energy deviation")
 a2.set_xlabel("$t$"); a2.set_ylim(1e-8, 1); a2.legend(loc="upper right", ncol=3, fontsize=6.5, handlelength=1.6, columnspacing=0.8)
-label(a1, "(a)"); label(a2, "(b)"); save(fig, "fig4_20_masses")
+label(a1, "(a)"); label(a2, "(b)"); save(fig, "fig4_14_masses")
 
 # 14 stability functions on the negative real axis
 z = np.linspace(-4, 0.5, 900)
@@ -201,7 +201,7 @@ R = {"explicit Euler": 1 + z, "RK4": 1 + z + z**2/2 + z**3/6 + z**4/24, "implici
 fig, ax = plt.subplots(figsize=W1)
 for i, (k, v) in enumerate(R.items()): ax.plot(z, np.abs(v), LS[i], label=k)
 ax.axhline(1, lw=0.5, color="k"); ax.set_ylim(0, 3); ax.set_xlabel(r"$z=h\lambda$"); ax.set_ylabel(r"$|R(z)|$")
-ax.legend(loc="upper center"); save(fig, "fig4_14_stability")
+ax.legend(loc="upper center"); save(fig, "fig4_15_stability")
 
 # 15 stiff linear PINN
 D = load("stiff_linear_data"); t = D["t"]
@@ -211,7 +211,7 @@ for ax, key, ttl in ((a1, "t_uniform", "(a) $u_0+tN$, uniform"), (a2, "phi_unifo
     ax.semilogx(t[1:], ex[1:, 0], color="0.72", lw=2.2); ax.semilogx(t[1:], ex[1:, 1], color="0.72", lw=2.2)
     ax.semilogx(t[1:], D[key][1:, 0], "-", label="$u_1$"); ax.semilogx(t[1:], D[key][1:, 1], "--", label="$u_2$")
     ax.set_xlabel("$t$"); ax.set_ylim(-1.2, 2.6); ax.legend(loc="lower left"); label(ax, ttl)
-save(fig, "fig4_15_stiff_pinn")
+save(fig, "fig4_16_stiff_pinn")
 
 # 16 van der Pol
 D = load("vanderpol_data")
@@ -222,7 +222,7 @@ for ax, mu, L, ttl in ((a1, 1, 1, r"(a) $\mu=1$"), (a2, 10, 1, r"(b) $\mu=10$, $
     ax.plot(D[f"t{mu}_{L}"], D[f"x{mu}_{L}"], "-", label="marching PINN")
     ax.set_xlabel("$t$"); ax.set_ylim(-3, 4.6); label(ax, ttl)
 a1.set_ylabel("$x$"); a1.legend(loc="lower left", fontsize=7)
-save(fig, "fig4_16_vanderpol")
+save(fig, "fig4_17_vanderpol")
 
 # 17 convergence
 T = txt("convergence")
@@ -236,7 +236,7 @@ a1.loglog([int(s[0]) for s in sh], [float(s[1]) for s in sh], "^:", ms=3, mfc="n
 a1.set_xlabel("number of steps $n$"); a1.set_ylabel("error"); a1.legend(loc="lower left")
 a2.loglog([int(p[1]) for p in pw], [float(p[2]) for p in pw], "o-", ms=3, mfc="none")
 a2.set_xlabel("PINN parameters"); a2.set_ylabel("max error"); a2.set_ylim(1e-6, 1e-3)
-label(a1, "(a)"); label(a2, "(b)"); save(fig, "fig4_17_convergence")
+label(a1, "(a)"); label(a2, "(b)"); save(fig, "fig4_18_convergence")
 
 # 18 accuracy against cost
 rows = re.findall(r"^(\S+(?: \S+)?)\s{2,}(.+?)\s{2,}([\d.e+-]+)\s+(\d+)\s+\S+$", txt("compare_methods"), re.M)
@@ -247,7 +247,7 @@ for p, m, e, c in rows:
               label=p if "PINN" in m else None)
 ax.set_xlabel("evaluations"); ax.set_ylabel("max error")
 ax.text(0.97, 0.05, "filled: PINN, open: classical", transform=ax.transAxes, ha="right", fontsize=7.5)
-ax.set_ylim(1e-11, 1e0); ax.legend(loc="upper left", fontsize=7, ncol=2); save(fig, "fig4_18_cost")
+ax.set_ylim(1e-11, 1e0); ax.legend(loc="upper left", fontsize=7, ncol=2); save(fig, "fig4_19_cost")
 
 # 19 parametric PINN
 rows = re.findall(r"^\s+([\d.]+)\s+([\d.]+e[+-]\d+)$", txt("parametric_decay"), re.M)
@@ -255,5 +255,5 @@ k = np.array([float(r[0]) for r in rows]); e = np.array([float(r[1]) for r in ro
 fig, ax = plt.subplots(figsize=W1)
 ax.semilogy(k, e, "o-", ms=3, mfc="none"); ax.axvspan(0.5, 5, color="0.9", lw=0)
 ax.text(2.75, 2e-2, "training range", ha="center", fontsize=8)
-ax.set_xlabel("$k$"); ax.set_ylabel("max error"); save(fig, "fig4_19_parametric")
+ax.set_xlabel("$k$"); ax.set_ylabel("max error"); save(fig, "fig4_20_parametric")
 print("figures written to", OUT)

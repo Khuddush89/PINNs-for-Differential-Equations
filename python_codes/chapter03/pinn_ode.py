@@ -20,6 +20,7 @@ def train(iters=5000, n_col=32, lr=1e-3, lam=1.0, seed=0, log=False):
         L_ic = torch.mean((net(t0) - 1.0)**2)     # initial condition u(0) = 1
         loss = L_r + lam*L_ic
         opt.zero_grad(); loss.backward(); opt.step()
+        # Store pre-update losses for the step that just ran.
         hist.append((L_r.item(), L_ic.item()))
         if log and k in (1, 100, 1000, 5000):
             print(f"iteration {k:4d}: L_r = {L_r.item():.3e}, L_ic = {L_ic.item():.3e}")

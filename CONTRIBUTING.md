@@ -16,9 +16,14 @@ example number and the suggested correction.
 
 ## 🔧 Changing the code
 
-* The programs are printed in the book, so changes are kept small and should not alter the printed
-  output. A change that does alter an output must update the file in `numerical_results/` produced by
-  rerunning the chapter (`bash run_all.sh N`).
+* Describe any change to a numerical method, default setting or reported diagnostic.
+  Keep the code and manuscript explanation consistent.
+* Preserve the archived measurements when checking a change. Use
+  `python scripts/repeat.py chapterNN/program.py` for a separate source snapshot and
+  output record. Report meaningful changes in accuracy or method ranking as well as
+  exit status. Timing or rounding differences alone need not be defects.
+* Replace a published reference record only as an intentional revision, keeping the
+  previous record and recording the new source, environment and settings.
 * Keep the conventions of the book: double precision (`torch.float64`), a fixed seed, and plain
   NumPy/SciPy/PyTorch without additional dependencies.
 * Figures are black and white, drawn by the chapter's `make_figures.py`.
@@ -27,7 +32,9 @@ example number and the suggested correction.
 ## 📬 Pull requests
 
 1. Fork the repository and create a branch.
-2. Rerun the chapters you touched and commit the updated outputs together with the code.
+2. Rerun the affected programs and include their verification records. If a figure or
+   shared helper changes, also check the dependent programs or figure builder. Use a
+   working copy for chapter shell runners, which overwrite their output folders.
 3. Describe the change and the reason for it in the pull request.
 
 By contributing you agree that your contribution is released under the MIT Licence of this repository.
